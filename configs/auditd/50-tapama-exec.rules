@@ -1,0 +1,4 @@
+# /etc/audit/rules.d/50-tapama-exec.rules — ghi moi lenh cua nguoi dung that (auid >= 1000) tren may control plane.
+# Khoa audit-wazuh-c: bo rule co san cua Wazuh hieu la "lenh". Can ca b32 lan b64.
+-a always,exit -F arch=b64 -S execve -F auid>=1000 -F auid!=unset -k audit-wazuh-c
+-a always,exit -F arch=b32 -S execve -F auid>=1000 -F auid!=unset -k audit-wazuh-c

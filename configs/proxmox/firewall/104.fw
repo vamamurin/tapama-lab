@@ -1,0 +1,19 @@
+[OPTIONS]
+enable: 1
+policy_in: DROP
+policy_out: DROP
+
+[RULES]
+IN ACCEPT -source 10.0.10.20 -p tcp -dport 9002 # ssh-gw (duong ham) -> SSH CA - NO DELETE
+IN ACCEPT -source 10.0.10.20 -p tcp -dport 22 # ssh-gw -> sshd (quan tri qua bastion)
+IN ACCEPT -source 10.0.10.11 -p tcp -dport 22 # break-glass tu host Proxmox
+OUT ACCEPT -dest 10.0.10.12 -p tcp -dport 443 # OIDC discovery + JWKS cua Authelia (qua Nginx) - NO DELETE
+OUT ACCEPT -dest 10.0.10.1 -p udp -dport 53 # DNS pfSense
+OUT ACCEPT -dest 10.0.10.1 -p tcp -dport 53 # DNS pfSense
+OUT ACCEPT -dest 10.0.20.10 -p tcp -dport 1514:1515 # Wazuh agent
+OUT DROP -dest 10.0.0.0/8 # moi dich noi bo khac
+OUT DROP -dest 172.16.0.0/12
+OUT DROP -dest 192.168.0.0/16
+OUT ACCEPT -p tcp -dport 80 # apt
+OUT ACCEPT -p tcp -dport 443 # apt (Debian, Smallstep, Wazuh)
+OUT ACCEPT -p udp -dport 123 # NTP

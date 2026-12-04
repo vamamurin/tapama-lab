@@ -1,0 +1,20 @@
+[Unit]
+Description=step-ca Device CA (Tapama)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=step
+Group=step
+Environment=STEPPATH=/etc/step-ca-device
+WorkingDirectory=/etc/step-ca-device
+ExecStart=/usr/bin/step-ca /etc/step-ca-device/config/ca.json --password-file /etc/step-ca-device/password.txt
+Restart=on-failure
+ProtectSystem=full
+ReadWritePaths=/etc/step-ca-device
+PrivateTmp=true
+NoNewPrivileges=true
+
+[Install]
+WantedBy=multi-user.target

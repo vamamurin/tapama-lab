@@ -1,0 +1,7 @@
+src_host,dst_ip,port,expected,note
+# ================================================================
+# policy-findings.csv — 2 dong CO TINH lech voi trang thai hien tai, de GHI LAI khoang trong.
+# Chay SAU policy.csv. Ca hai dong KY VONG ra "SAI<<" — do la muc dich.
+# ================================================================
+step-ca-01,10.0.10.12,22,BLOCK,PHAT HIEN: SSH thieu -source tren VM100 -> hien ra ALLOW. Sua thanh -source 10.0.10.11 roi do lai -> het SAI
+ssh-gw-01,10.0.40.13,22,ALLOW,DANG ONBOARD: mariadb chua co rule .20:22 -> hien ra BLOCK. Lam muc 8 runbook SSH roi het SAI

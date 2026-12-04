@@ -1,0 +1,6 @@
+[Unit]
+Description=Kiem tra muc day thin pool pve/data
+
+[Service]
+Type=oneshot
+ExecStart=/usr/local/sbin/check-thinpool.sh

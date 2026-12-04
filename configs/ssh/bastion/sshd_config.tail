@@ -1,0 +1,15 @@
+# --- Tapama bastion: phai nam cuoi file ---
+Match Address 10.0.10.11
+    AuthorizedKeysFile .ssh/authorized_keys
+
+Match User jump-infra
+    AllowTcpForwarding local
+    PermitOpen 10.0.10.12:22 10.0.10.13:22 10.0.10.21:22 10.0.10.22:22 10.0.40.13:22
+    PermitTTY no
+    ForceCommand /usr/sbin/nologin
+
+Match User jump-tenant
+    AllowTcpForwarding local
+    PermitOpen 10.0.30.51:22 10.0.30.52:22 10.0.30.55:22 10.0.30.56:22
+    PermitTTY no
+    ForceCommand /usr/sbin/nologin

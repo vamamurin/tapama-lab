@@ -1,0 +1,15 @@
+[Unit]
+Description=Renewal gate cho Tapama Device CA
+After=network.target
+
+[Service]
+ExecStart=/usr/bin/python3 -I /usr/local/sbin/renew-gate.py
+DynamicUser=yes
+ProtectSystem=strict
+ProtectHome=yes
+PrivateTmp=yes
+NoNewPrivileges=yes
+Restart=on-failure
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,43 @@
+<!-- /var/ossec/etc/rules/local_rules.xml (trich) — rule tuy chinh cua tapama-lab.
+     Kiem moi thay doi bang /var/ossec/bin/wazuh-logtest. -->
+
+<!-- mTLS thiet bi (docs/runbooks/device-ca-mtls.md muc 9).
+     Muc 7/5 co y duoi 10: KHONG kich active-response firewall-drop chan IP cua chinh quan tri vien. -->
+<group name="nginx,mtls,">
+  <rule id="100300" level="7">
+    <if_sid>31101</if_sid>
+    <match>dev_verify="FAILED</match>
+    <description>mTLS: chung chi thiet bi bi tu choi (thu hoi / sai CA / het han)</description>
+  </rule>
+  <rule id="100301" level="5">
+    <if_sid>31101</if_sid>
+    <match>dev_verify="NONE"</match>
+    <description>mTLS: truy cap trang quan tri khong co chung chi thiet bi</description>
+  </rule>
+  <rule id="100302" level="9">
+    <program_name>device-crl</program_name>
+    <match>WARNING|ERROR</match>
+    <description>CRL thiet bi: loi lam moi hoac sap het han - nguy co khoa quan tri</description>
+  </rule>
+</group>
+
+<!-- Brute-force Authelia, phat tu agent Nginx -> active-response chan dung cho
+     (docs/runbooks/brute-force-detection.md muc 4). -->
+<group name="authelia,attack,">
+  <!-- Dem moi request 4xx (401 that bai / 429 rate-limit) toi endpoint dang nhap -->
+  <rule id="100120" level="5">
+    <if_sid>31101</if_sid>              <!-- 31101 bat ca 40x lan 42x; KHONG dung 31100 (se bi 31101 thang) -->
+    <url>/api/firstfactor</url>
+    <description>Authelia login: HTTP $(id) tu $(srcip)</description>
+    <group>authentication_failed,</group>
+  </rule>
+
+  <!-- >=10 cai tren tu CUNG mot IP trong 30s = brute-force -> L10 -->
+  <rule id="100121" level="10" frequency="10" timeframe="30">
+    <if_matched_sid>100120</if_matched_sid>
+    <same_source_ip />
+    <description>Authelia: Brute-force tu $(srcip) - kich hoat chan tu dong</description>
+    <mitre><id>T1110</id></mitre>
+    <group>brute_force,authentication_failures,</group>
+  </rule>
+</group>

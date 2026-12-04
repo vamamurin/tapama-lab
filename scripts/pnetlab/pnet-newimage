@@ -1,0 +1,74 @@
+#!/bin/bash
+# pnet-newimage <thu-muc-node> <ten-image-moi>
+#   Gop overlay cua mot node QEMU + image goc thanh MOT image doc lap, nen (qemu-img convert -c),
+#   dat vao /opt/unetlab/addons/qemu/<ten-image-moi>/. Image goc va moi node khac KHONG bi dong toi.
+#   <thu-muc-node>  : /opt/unetlab/tmp/<pod>/<lab-id>/<node-id>   (xem bang pnet-audit.py, muc 2)
+#   <ten-image-moi> : cung tien to voi image goc, vd linux-kali-large-2019.3 -> linux-kali-2026-11
+# Node phai dang TAT (tat tu ben trong may roi moi Stop tren web).
+# Xem docs/runbooks/pnetlab-don-dep.md muc 3.
+set -euo pipefail
+
+UNL=${UNL:-/opt/unetlab}
+QDIR=$UNL/addons/qemu
+die() { echo "LOI: $*" >&2; exit 1; }
+
+[ $# -eq 2 ] || die "cach dung: pnet-newimage <thu-muc-node> <ten-image-moi>"
+SRC=$(realpath "$1"); NEW=$2
+[ -d "$SRC" ] || die "khong co thu muc $SRC"
+[[ $NEW =~ ^[a-z0-9]+-[A-Za-z0-9._-]+$ ]] || die "ten '$NEW' phai dang <tiento>-<ten>, chi chu, so, . _ -"
+DST=$QDIR/$NEW
+[ -e "$DST" ] && die "$DST da ton tai"
+
+QIMG=$(command -v qemu-img || true)
+[ -n "$QIMG" ] || QIMG=/opt/qemu/bin/qemu-img
+[ -x "$QIMG" ] || die "khong tim thay qemu-img"
+qinfo() { "$QIMG" info -U --output=json "$1" 2>/dev/null || "$QIMG" info --output=json "$1"; }
+jget() { python3 -c 'import json,sys; d=json.load(sys.stdin); print(d.get(sys.argv[1]) or "")' "$1"; }
+
+shopt -s nullglob
+DISKS=("$SRC"/*.qcow2)
+[ ${#DISKS[@]} -gt 0 ] || die "$SRC khong co file .qcow2 (node chua tung start, hoac khong phai node QEMU)"
+
+# 1. Node khong duoc chay: khong tien trinh nao dang mo file trong thu muc node
+for p in /proc/[0-9]*/fd/*; do
+  t=$(readlink "$p" 2>/dev/null) || continue
+  [[ $t == "$SRC"/* ]] && die "file $t dang duoc mo (PID $(cut -d/ -f3 <<<"$p")) - tat node truoc"
+done
+
+# 2. Image goc va tien to
+B=$(qinfo "${DISKS[0]}" | jget full-backing-filename)
+[ -n "$B" ] || B=$(qinfo "${DISKS[0]}" | jget backing-filename)
+[ -n "$B" ] || die "${DISKS[0]} khong co backing file - khong phai overlay cua PNETLab"
+BASEDIR=$(dirname "$(realpath "$B")"); BASE=$(basename "$BASEDIR")
+[ "${BASE%%-*}" = "${NEW%%-*}" ] || die "tien to '${NEW%%-*}' khac image goc '$BASE' - template se khong nhan"
+
+# 3. Cho trong: can toi da (overlay + goc) cho moi dia, cong 10%
+need=0
+for d in "${DISKS[@]}"; do
+  need=$(( need + $(du -B1 "$d" | cut -f1) ))
+  b=$(qinfo "$d" | jget full-backing-filename); [ -n "$b" ] && need=$(( need + $(du -LB1 "$b" | cut -f1) ))
+done
+need=$(( need * 11 / 10 ))
+avail=$(df -B1 --output=avail "$QDIR" | tail -1)
+echo "Image goc : $BASE"
+echo "Dia       : ${DISKS[*]##*/}"
+echo "Can toi da: $(numfmt --to=iec "$need")  | Con trong: $(numfmt --to=iec "$avail")"
+[ "$avail" -gt "$need" ] || die "khong du cho - Wipe/xoa bot truoc (pnet-audit.py, muc 7)"
+
+# 4. Convert vao thu muc tam cung filesystem, xong moi doi ten (khong de image do dang hien tren web)
+STAGE=$UNL/addons/.newimage-$NEW
+rm -rf "$STAGE"; mkdir -p "$STAGE"
+trap 'rm -rf "$STAGE"' EXIT
+for d in "${DISKS[@]}"; do
+  echo "== convert ${d##*/}"
+  "$QIMG" convert -p -c -O qcow2 "$d" "$STAGE/${d##*/}"
+  "$QIMG" check "$STAGE/${d##*/}" >/dev/null || die "qemu-img check that bai voi ${d##*/}"
+done
+mv "$STAGE" "$DST"; trap - EXIT
+
+[ -x "$UNL/wrappers/unl_wrapper" ] && "$UNL/wrappers/unl_wrapper" -a fixpermissions
+echo
+ls -l "$DST"; du -sh "$DST"
+others=$(cd "$BASEDIR" && ls -A | grep -vE '\.qcow2$' || true)
+[ -n "$others" ] && echo "Luu y: thu muc goc con file khong phai dia (khong chep): $others"
+echo "Xong. Tren web: Edit node -> Image -> $NEW, roi Wipe node do. Image goc $BASE giu nguyen."

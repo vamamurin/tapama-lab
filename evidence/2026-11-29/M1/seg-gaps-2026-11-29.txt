@@ -1,0 +1,8 @@
+# seg-check 2026-11-29T16:31:40Z  nguon: policy-findings.csv
+SRC              DST             PORT   EXPECT  ACTUAL  KQ       NOTE
+step-ca-01       10.0.10.12      22     BLOCK   BLOCK   OK       PHAT HIEN: SSH thieu -source tren VM100 -> hien ra ALLOW. Sua thanh -source 10.0.10.11 roi do lai -> het SAI
+ssh-gw-01        10.0.40.13      22     ALLOW   ALLOW   OK       DANG ONBOARD: mariadb chua co rule .20:22 -> hien ra BLOCK. Lam muc 8 runbook SSH roi het SAI
+--------------------------------------------------------------
+M (luong da kiem)      = 2
+unintended (SAI<<)     = 0
+ERR-SSH (chua kiem)    = 0

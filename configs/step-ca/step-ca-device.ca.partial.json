@@ -1,0 +1,27 @@
+{
+  "address": ":9001",
+  "dnsNames": ["10.0.10.21"],
+  "crl": {
+    "enabled": true,
+    "generateOnRevoke": true,
+    "cacheDuration": "168h",
+    "renewPeriod": "24h",
+    "idpURL": "https://10.0.10.21:9001/1.0/crl"
+  },
+  "authority": {
+    "provisioners": [
+      {
+        "type": "JWK",
+        "name": "devices-admin",
+        "claims": {
+          "minTLSCertDuration": "1h",
+          "maxTLSCertDuration": "2160h",
+          "defaultTLSCertDuration": "2160h"
+        },
+        "options": {
+          "x509": { "templateFile": "/etc/step-ca-device/templates/device-leaf.tpl" }
+        }
+      }
+    ]
+  }
+}

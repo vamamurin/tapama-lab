@@ -1,0 +1,21 @@
+#!/bin/bash
+# Moi ngay mot lan: duong ham tam toi SSH CA -> Authelia (mat khau + TOTP) -> chung chi SSH 8h trong ssh-agent.
+set -euo pipefail
+STEP=${STEP:-step-cli}
+D="$HOME/.tapama-device"; CN=vamamurin
+EMAIL='<email-trong-authelia>'      # PHAI thay: dung lam comment cua khoa trong ssh-agent
+FORCE=0; [ "${1:-}" = "-f" ] && FORCE=1   # ./ssh-login -f : bo chung chi cu, xin lai ngay
+
+export WSTUNNEL_HTTP_UPGRADE_PATH_PREFIX="$(cat "$D/ws-prefix")"   # nhu ws-proxy: prefix khong nam tren dong lenh
+wstunnel client --log-lvl=off \
+  --tls-certificate "$D/$CN.crt" --tls-private-key "$D/$CN.key" --tls-verify-certificate \
+  -L tcp://127.0.0.1:9002:10.0.10.22:9002 \
+  wss://ssh.tapama.cloud:443 &
+WS=$!
+trap 'kill "$WS" 2>/dev/null' EXIT
+sleep 1
+
+# Chi go chung chi do Tapama SSH CA ky; khoa SSH khac trong agent giu nguyen
+[ "$FORCE" = 1 ] && { "$STEP" ssh logout --context tapama-ssh || true; }
+"$STEP" ssh login "$EMAIL" --provisioner authelia --context tapama-ssh
+ssh-add -l | grep -i cert

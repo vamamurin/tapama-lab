@@ -1,0 +1,22 @@
+[Unit]
+Description=step-ca SSH CA (Tapama)
+After=network-online.target
+Wants=network-online.target
+StartLimitIntervalSec=0
+
+[Service]
+Type=simple
+User=step
+Group=step
+Environment=STEPPATH=/etc/step-ca-ssh
+WorkingDirectory=/etc/step-ca-ssh
+ExecStart=/usr/bin/step-ca /etc/step-ca-ssh/config/ca.json --password-file /etc/step-ca-ssh/password.txt
+Restart=on-failure
+RestartSec=30
+ProtectSystem=full
+ReadWritePaths=/etc/step-ca-ssh
+PrivateTmp=true
+NoNewPrivileges=true
+
+[Install]
+WantedBy=multi-user.target

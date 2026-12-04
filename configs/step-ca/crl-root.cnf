@@ -1,0 +1,11 @@
+# crl-root/crl.cnf — ky CRL cua Tapama Device Root CA tren may OFFLINE (han 1 nam).
+# openssl ca -config crl-root/crl.cnf -gencrl -cert device_root_ca.crt -keyfile device_root_ca.key -out device_root.crl.pem
+# Luu ca thu muc crl-root/ (index.txt, crlnumber) cung root key tren USB ma hoa.
+[ ca ]
+default_ca = devroot
+
+[ devroot ]
+database         = ./crl-root/index.txt
+crlnumber        = ./crl-root/crlnumber
+default_md       = sha256
+default_crl_days = 365

@@ -1,0 +1,44 @@
+src_host,dst_ip,port,expected,note
+# ================================================================
+# policy.csv — ma tran KY VONG (theo y do thiet ke), doi chieu dump .fw 29/11/2026
+# Cot: src_host (ten trong ~/.ssh/config), dst_ip, port, expected(ALLOW/BLOCK), note
+# CHI gom nguon SSH vao duoc qua bastion: nginx-prod-01, step-ca-01, ssh-ca-01, ssh-gw-01.
+# Nguon tenant/guacamole CHUA onboard SSH-qua-bastion -> chay tay tu console (xem ghi chu cuoi).
+# Toan bo 30 dong nay PHAI dat (unintended = 0) khi pve-firewall chay dung.
+# 29/11/2026: gop 2 dong tu policy-findings.csv sau khi da sua rule (VM100 SSH, onboard mariadb).
+# ================================================================
+# --- Nginx (reverse proxy) -> dich hop le (ALLOW) ---
+nginx-prod-01,10.0.30.51,80,ALLOW,Nginx -> tenant ela
+nginx-prod-01,10.0.30.52,80,ALLOW,Nginx -> tenant flux
+nginx-prod-01,10.0.30.55,80,ALLOW,Nginx -> tenant cms
+nginx-prod-01,10.0.30.56,80,ALLOW,Nginx -> tenant overleaf
+nginx-prod-01,10.0.10.21,9000,ALLOW,Nginx -> Server CA (ACME)
+nginx-prod-01,10.0.10.21,9001,ALLOW,Nginx -> Device CA (CRL)
+nginx-prod-01,10.0.10.13,8080,ALLOW,Nginx -> Guacamole
+nginx-prod-01,10.0.20.10,443,ALLOW,Nginx -> Wazuh dashboard
+nginx-prod-01,10.0.10.20,8022,ALLOW,Nginx -> wstunnel (bastion)
+nginx-prod-01,10.0.10.10,9091,ALLOW,Nginx -> Authelia (auth_request)
+# --- Nginx KHONG duoc phep (BLOCK) ---
+nginx-prod-01,10.0.40.13,3306,BLOCK,Nginx khong phai duong toi CSDL (chi Guacamole)
+nginx-prod-01,10.0.10.21,22,BLOCK,Nginx khong SSH duoc step-ca (102 chi cho .11/.20)
+# --- step-ca (nguon) khong cham vung khac ---
+step-ca-01,10.0.40.13,3306,BLOCK,step-ca khong cham CSDL
+step-ca-01,10.0.30.52,80,BLOCK,step-ca khong cham tenant web
+step-ca-01,10.0.10.12,22,BLOCK,SSH vao Nginx chi tu .11/.20 (da bo rule thieu -source 29/11)
+# --- SSH CA (104) egress bi chan — S17 ---
+ssh-ca-01,10.0.10.12,443,ALLOW,SSH CA -> Nginx 443 (OIDC discovery)
+ssh-ca-01,10.0.20.10,1514,ALLOW,SSH CA -> Wazuh agent
+ssh-ca-01,10.0.10.21,9000,BLOCK,SSH CA egress chan toi Server CA (S17)
+ssh-ca-01,10.0.10.21,9001,BLOCK,SSH CA egress chan toi Device CA
+ssh-ca-01,10.0.10.20,22,BLOCK,SSH CA khong mo duoc toi bastion
+ssh-ca-01,10.0.40.13,3306,BLOCK,SSH CA khong cham CSDL
+# --- Bastion (103) egress bi chan — chi mo dung dich ---
+ssh-gw-01,10.0.10.22,9002,ALLOW,bastion -> SSH CA (duong ham)
+ssh-gw-01,10.0.10.12,22,ALLOW,bastion -> nginx SSH (jump-infra)
+ssh-gw-01,10.0.10.21,22,ALLOW,bastion -> step-ca SSH (jump-infra)
+ssh-gw-01,10.0.40.13,22,ALLOW,bastion -> mariadb SSH (jump-infra; can 401.fw .20:22 + rule pfSense)
+ssh-gw-01,10.0.20.10,1514,ALLOW,bastion -> Wazuh agent
+ssh-gw-01,10.0.10.21,9000,BLOCK,bastion khong cham Server CA
+ssh-gw-01,10.0.10.10,9091,BLOCK,bastion khong cham Authelia
+ssh-gw-01,10.0.20.10,443,BLOCK,bastion khong cham Wazuh dashboard
+ssh-gw-01,10.0.30.52,80,BLOCK,bastion chi mo :22 toi tenant khong :80

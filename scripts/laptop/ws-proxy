@@ -1,0 +1,11 @@
+#!/bin/sh
+# ProxyCommand: duong ham WebSocket qua Nginx (mTLS thiet bi) toi sshd cua bastion.
+# Dung thang .crt/.key thiet bi -> sau khi gia han thiet bi thi tu dung chung chi moi.
+D="$HOME/.tapama-device"; CN="${TAPAMA_CN:-vamamurin}"     # TAPAMA_CN: thu bang thiet bi khac (S5)
+WSTUNNEL_HTTP_UPGRADE_PATH_PREFIX="$(cat "$D/ws-prefix")"
+export WSTUNNEL_HTTP_UPGRADE_PATH_PREFIX
+exec wstunnel client --log-lvl=off \
+  --tls-certificate "$D/$CN.crt" --tls-private-key "$D/$CN.key" \
+  --tls-verify-certificate \
+  -L stdio://127.0.0.1:22 \
+  wss://ssh.tapama.cloud:443

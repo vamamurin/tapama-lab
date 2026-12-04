@@ -1,0 +1,36 @@
+# seg-check 2026-11-29T17:01:06Z  nguon: policy.csv
+SRC              DST             PORT   EXPECT  ACTUAL  KQ       NOTE
+nginx-prod-01    10.0.30.51      80     ALLOW   ALLOW   OK       Nginx -> tenant ela
+nginx-prod-01    10.0.30.52      80     ALLOW   ALLOW   OK       Nginx -> tenant flux
+nginx-prod-01    10.0.30.55      80     ALLOW   ALLOW   OK       Nginx -> tenant cms
+nginx-prod-01    10.0.30.56      80     ALLOW   ALLOW   OK       Nginx -> tenant overleaf
+nginx-prod-01    10.0.10.21      9000   ALLOW   ALLOW   OK       Nginx -> Server CA (ACME)
+nginx-prod-01    10.0.10.21      9001   ALLOW   ALLOW   OK       Nginx -> Device CA (CRL)
+nginx-prod-01    10.0.10.13      8080   ALLOW   ALLOW   OK       Nginx -> Guacamole
+nginx-prod-01    10.0.20.10      443    ALLOW   ALLOW   OK       Nginx -> Wazuh dashboard
+nginx-prod-01    10.0.10.20      8022   ALLOW   ALLOW   OK       Nginx -> wstunnel (bastion)
+nginx-prod-01    10.0.10.10      9091   ALLOW   ALLOW   OK       Nginx -> Authelia (auth_request)
+nginx-prod-01    10.0.40.13      3306   BLOCK   BLOCK   OK       Nginx khong phai duong toi CSDL (chi Guacamole)
+nginx-prod-01    10.0.10.21      22     BLOCK   BLOCK   OK       Nginx khong SSH duoc step-ca (102 chi cho .11/.20)
+step-ca-01       10.0.40.13      3306   BLOCK   BLOCK   OK       step-ca khong cham CSDL
+step-ca-01       10.0.30.52      80     BLOCK   BLOCK   OK       step-ca khong cham tenant web
+step-ca-01       10.0.10.12      22     BLOCK   BLOCK   OK       SSH vao Nginx chi tu .11/.20 (da bo rule thieu -source 29/11)
+ssh-ca-01        10.0.10.12      443    ALLOW   ALLOW   OK       SSH CA -> Nginx 443 (OIDC discovery)
+ssh-ca-01        10.0.20.10      1514   ALLOW   ALLOW   OK       SSH CA -> Wazuh agent
+ssh-ca-01        10.0.10.21      9000   BLOCK   BLOCK   OK       SSH CA egress chan toi Server CA (S17)
+ssh-ca-01        10.0.10.21      9001   BLOCK   BLOCK   OK       SSH CA egress chan toi Device CA
+ssh-ca-01        10.0.10.20      22     BLOCK   BLOCK   OK       SSH CA khong mo duoc toi bastion
+ssh-ca-01        10.0.40.13      3306   BLOCK   BLOCK   OK       SSH CA khong cham CSDL
+ssh-gw-01        10.0.10.22      9002   ALLOW   ALLOW   OK       bastion -> SSH CA (duong ham)
+ssh-gw-01        10.0.10.12      22     ALLOW   ALLOW   OK       bastion -> nginx SSH (jump-infra)
+ssh-gw-01        10.0.10.21      22     ALLOW   ALLOW   OK       bastion -> step-ca SSH (jump-infra)
+ssh-gw-01        10.0.40.13      22     ALLOW   ALLOW   OK       bastion -> mariadb SSH (jump-infra; can 401.fw .20:22 + rule pfSense)
+ssh-gw-01        10.0.20.10      1514   ALLOW   ALLOW   OK       bastion -> Wazuh agent
+ssh-gw-01        10.0.10.21      9000   BLOCK   BLOCK   OK       bastion khong cham Server CA
+ssh-gw-01        10.0.10.10      9091   BLOCK   BLOCK   OK       bastion khong cham Authelia
+ssh-gw-01        10.0.20.10      443    BLOCK   BLOCK   OK       bastion khong cham Wazuh dashboard
+ssh-gw-01        10.0.30.52      80     BLOCK   BLOCK   OK       bastion chi mo :22 toi tenant khong :80
+--------------------------------------------------------------
+M (luong da kiem)      = 30
+unintended (SAI<<)     = 0
+ERR-SSH (chua kiem)    = 0

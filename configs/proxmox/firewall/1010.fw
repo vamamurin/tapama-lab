@@ -1,0 +1,17 @@
+[OPTIONS]
+enable: 1
+policy_in: DROP
+policy_out: DROP
+macfilter: 1
+
+[RULES]
+IN ACCEPT -source 10.0.10.12 -p tcp -dport 80 # Nginx -> PnetLab web - NO DELETE
+IN ACCEPT -source 10.0.10.11 -p tcp -dport 22 # host Proxmox -> SSH (chuyen image, break-glass)
+OUT ACCEPT -dest 10.0.30.1 -p udp -dport 53 # DNS -> pfSense
+OUT ACCEPT -dest 10.0.30.1 -p tcp -dport 53 # DNS -> pfSense
+OUT DROP -dest 10.0.0.0/8 # khong cham mang noi bo - ke ca VM khach cung VLAN 30
+OUT DROP -dest 172.16.0.0/12 # dai noi bo
+OUT DROP -dest 192.168.0.0/16 # dai noi bo, gom ca mang WAN 192.168.1.0/24
+OUT ACCEPT -p tcp -dport 80 # web ra Internet
+OUT ACCEPT -p tcp -dport 443 # web ra Internet
+OUT ACCEPT -p udp -dport 123 # NTP

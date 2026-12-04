@@ -1,0 +1,15 @@
+# Never commit key material or raw exports
+*.key
+*.p12
+*.pem
+*.crt
+*.csr
+*.krl
+*.raw.json
+config-pfSense*.xml
+fw-export-*.txt
+fw-pfsense-*.txt
+server.env
+ws-prefix
+p12pass
+.DS_Store

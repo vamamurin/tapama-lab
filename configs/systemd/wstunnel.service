@@ -1,0 +1,29 @@
+[Unit]
+Description=wstunnel server - cong SSH Tapama (chi nhan tu Nginx)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+User=wstunnel
+Group=wstunnel
+EnvironmentFile=/etc/wstunnel/server.env
+ExecStart=/usr/local/bin/wstunnel server ws://10.0.10.20:8022 \
+    --restrict-to 127.0.0.1:22 \
+    --restrict-to 10.0.10.22:9002
+Restart=on-failure
+RestartSec=5
+NoNewPrivileges=yes
+ProtectSystem=strict
+ProtectHome=yes
+PrivateTmp=yes
+PrivateDevices=yes
+ProtectKernelTunables=yes
+ProtectKernelModules=yes
+ProtectControlGroups=yes
+RestrictAddressFamilies=AF_INET AF_INET6 AF_UNIX
+CapabilityBoundingSet=
+LockPersonality=yes
+MemoryDenyWriteExecute=yes
+
+[Install]
+WantedBy=multi-user.target

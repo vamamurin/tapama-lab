@@ -1,0 +1,28 @@
+<!-- VI DU minh hoa (khong phai ban trich nguyen van) — cac khoi ossec.conf lien quan (agent / manager). Doi chieu voi ossec.conf that truoc khi dung. -->
+
+<!-- Agent tren may control plane: doc auditd (docs/runbooks/ssh-ca-bastion.md muc 12) -->
+<localfile>
+  <log_format>audit</log_format>
+  <location>/var/log/audit/audit.log</location>
+</localfile>
+
+<!-- Agent tren Nginx: access log dang mtls cua tung site + log dang nhap Authelia -->
+<localfile>
+  <log_format>apache</log_format>
+  <location>/var/log/nginx/*.access.log</location>
+</localfile>
+
+<!-- Agent tren Pi Authelia: Docker -> syslog tag authelia -> rsyslog -> file -->
+<localfile>
+  <log_format>syslog</log_format>
+  <location>/var/log/authelia.log</location>
+</localfile>
+
+<!-- Manager: active-response dung lai khoi co san. 100121 phat tu agent Nginx
+     nen location=local -> iptables DROP chay tren Nginx (noi thay IP that). -->
+<active-response>
+  <command>firewall-drop</command>
+  <location>local</location>
+  <level>10</level>
+  <timeout>300</timeout>
+</active-response>

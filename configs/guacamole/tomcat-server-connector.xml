@@ -1,0 +1,8 @@
+<Connector port="8080" protocol="HTTP/1.1"
+           connectionTimeout="600000"
+           redirectPort="8443"
+           maxParameterCount="1000"
+           maxPostSize="-1"
+           maxSwallowSize="-1"
+           disableUploadTimeout="true"
+           compression="off" />

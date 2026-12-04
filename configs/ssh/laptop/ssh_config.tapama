@@ -1,0 +1,45 @@
+# --- Tapama: cong SSH (bastion) ---
+Host tapama-gw-infra tapama-gw-tenant ssh-gw-01
+    HostName 127.0.0.1
+    HostKeyAlias ssh-gw-01
+    ProxyCommand ~/.tapama-device/ws-proxy
+Host tapama-gw-infra
+    User jump-infra
+Host tapama-gw-tenant
+    User jump-tenant
+Host ssh-gw-01
+    User <user>
+
+# --- VLAN 10 / 40 (vai tro infra) ---
+Host nginx-prod-01
+    HostName 10.0.10.12
+Host guacamole-01
+    HostName 10.0.10.13
+Host step-ca-01
+    HostName 10.0.10.21
+Host ssh-ca-01
+    HostName 10.0.10.22
+Host mariadb-tenant-01
+    HostName 10.0.40.13
+Host nginx-prod-01 guacamole-01 step-ca-01 ssh-ca-01 mariadb-tenant-01
+    ProxyJump tapama-gw-infra
+    User <user>
+
+# --- VLAN 30 (vai tro tenant) ---
+Host ela
+    HostName 10.0.30.51
+Host flux
+    HostName 10.0.30.52
+Host cms
+    HostName 10.0.30.55
+Host overleaf
+    HostName 10.0.30.56
+Host ela flux cms overleaf
+    ProxyJump tapama-gw-tenant
+    User <user>
+
+# --- Chung cho moi may Tapama ---
+Host tapama-gw-* ssh-gw-01 nginx-prod-01 guacamole-01 step-ca-01 ssh-ca-01 mariadb-tenant-01 ela flux cms overleaf
+    ForwardAgent no
+    UserKnownHostsFile ~/.ssh/known_hosts.tapama
+    StrictHostKeyChecking ask
