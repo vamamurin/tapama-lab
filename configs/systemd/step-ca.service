@@ -1,0 +1,21 @@
+# /etc/systemd/system/step-ca.service
+[Unit]
+Description=step-ca Tapama Internal CA
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=step
+Group=step
+Environment=STEPPATH=/etc/step-ca
+ExecStart=/usr/bin/step-ca /etc/step-ca/config/ca.json --password-file /etc/step-ca/password.txt
+Restart=on-failure
+RestartSec=5
+ProtectSystem=full
+ReadWritePaths=/etc/step-ca
+PrivateTmp=true
+NoNewPrivileges=true
+
+[Install]
+WantedBy=multi-user.target

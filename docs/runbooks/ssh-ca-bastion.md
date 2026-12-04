@@ -1,6 +1,6 @@
 # Runbook — Giai đoạn 2: SSH qua terminal (SSH CA + Authelia OIDC + đường hầm mTLS)
 
-> **Phiên bản:** 1.2 — 09/11/2026 · **Trạng thái (cập nhật 04/12/2026):** đã triển khai. SSH qua bastion chạy từ 29/10/2026; các máy dùng thường xuyên đã đưa vào SSH CA, các máy còn lại đưa dần theo mục 8 (quy trình rút gọn: [`client-laptop.md`](client-laptop.md) mục 4.11).
+> **Phiên bản:** 1.2 — 09/11/2026 · **Trạng thái (cập nhật 04/12/2026):** đã triển khai. SSH qua bastion chạy từ 29/10/2026; các máy dùng thường xuyên đã đưa vào SSH CA, các máy còn lại đưa dần theo mục 8 (quy trình rút gọn: [`client-laptop.md`](client-laptop.md) mục 4.11). **Mục 12 (auditd) chưa thực hiện.**
 > **Thay cho:** kế hoạch Teleport ở mục 7, Giai đoạn 2 của tài liệu bàn giao bản 2.2 (lý do ở mục 0.2).
 > **Liên quan:** [`../01-ban-giao-he-thong.md`](../01-ban-giao-he-thong.md) bản 2.2 và bổ sung bản 2.3 [`../02-ban-giao-bo-sung-v2.3.md`](../02-ban-giao-bo-sung-v2.3.md) (mục 3, 4.3, 4.4, 4.8, 5, 6.20, 7); [`device-ca-mtls.md`](device-ca-mtls.md) (Device CA, `mtls-device.conf`, CRL, thu hồi thiết bị).
 > **Quy ước:** giống runbook Device CA — **⚠️ Cần kiểm** là điểm chưa xác minh được trên hệ thống thật; chạy lệnh kiểm tương ứng trước khi tin. Danh sách đầy đủ ở Phụ lục B.
@@ -1242,7 +1242,7 @@ Kiểm: S1 (không chứng chỉ thiết bị → `400`), S3 (`ssh-login` rồi 
 - Debian 12 genericcloud chỉ có journald. Cách đơn giản: `apt install rsyslog` để có `/var/log/auth.log` và `/var/log/syslog` cho Wazuh agent; hoặc dùng localfile journald nếu bản agent hỗ trợ. ⚠️ Cần kiểm.
 - Thêm `/var/log/nginx/ssh.access.log` vào localfile của agent trên VM 100 nếu cấu hình hiện tại không dùng wildcard.
 
-**auditd** — bật trước cho control plane (VM 100, 101, 102, 103, 104, 401): Wazuh đang sát ngưỡng tài nguyên (mục 6.3 tài liệu bàn giao).
+**auditd** *(chưa thực hiện — 04/12/2026)* — bật trước cho control plane (VM 100, 101, 102, 103, 104, 401): Wazuh đang sát ngưỡng tài nguyên (mục 6.3 tài liệu bàn giao).
 
 ```bash
 sudo apt install -y auditd

@@ -8,6 +8,7 @@ IN ACCEPT -source 10.0.10.12 -p tcp -dport 8022 # Nginx -> wstunnel (cong SSH) -
 IN ACCEPT -source 10.0.10.11 -p tcp -dport 22 # break-glass tu host Proxmox
 OUT ACCEPT -dest 10.0.10.22 -p tcp -dport 9002 # duong ham -> SSH CA - NO DELETE
 OUT ACCEPT -dest 10.0.10.12,10.0.10.13,10.0.10.21,10.0.10.22,10.0.40.13 -p tcp -dport 22 # jump-infra - khop PermitOpen
+OUT ACCEPT -dest 10.0.20.10 -p tcp -dport 22
 OUT ACCEPT -dest 10.0.30.51,10.0.30.52,10.0.30.55,10.0.30.56 -p tcp -dport 22 # jump-tenant - khop PermitOpen
 OUT ACCEPT -dest 10.0.10.1 -p udp -dport 53 # DNS pfSense
 OUT ACCEPT -dest 10.0.10.1 -p tcp -dport 53 # DNS pfSense

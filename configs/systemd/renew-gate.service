@@ -1,5 +1,6 @@
+# /etc/systemd/system/renew-gate.service
 [Unit]
-Description=Renewal gate cho Tapama Device CA
+Description=Renew gate cho Device CA (approve through Authelia)
 After=network.target
 
 [Service]

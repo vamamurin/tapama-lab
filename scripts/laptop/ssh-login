@@ -3,8 +3,9 @@
 set -euo pipefail
 STEP=${STEP:-step-cli}
 D="$HOME/.tapama-device"; CN=vamamurin
-EMAIL='<email-trong-authelia>'      # PHAI thay: dung lam comment cua khoa trong ssh-agent
-FORCE=0; [ "${1:-}" = "-f" ] && FORCE=1   # ./ssh-login -f : bo chung chi cu, xin lai ngay
+EMAIL='<email-tai-khoan-authelia>'
+
+FORCE=0; [ "${1:-}" = "-f" ] && FORCE=1
 
 export WSTUNNEL_HTTP_UPGRADE_PATH_PREFIX="$(cat "$D/ws-prefix")"   # nhu ws-proxy: prefix khong nam tren dong lenh
 wstunnel client --log-lvl=off \
@@ -15,7 +16,7 @@ WS=$!
 trap 'kill "$WS" 2>/dev/null' EXIT
 sleep 1
 
-# Chi go chung chi do Tapama SSH CA ky; khoa SSH khac trong agent giu nguyen
 [ "$FORCE" = 1 ] && { "$STEP" ssh logout --context tapama-ssh || true; }
+
 "$STEP" ssh login "$EMAIL" --provisioner authelia --context tapama-ssh
 ssh-add -l | grep -i cert

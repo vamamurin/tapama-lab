@@ -1,0 +1,8 @@
+[OPTIONS]
+enable: 1
+policy_in: DROP
+policy_out: ACCEPT
+
+[RULES]
+
+IN ACCEPT -source 10.0.10.13 -p tcp -dport 3306

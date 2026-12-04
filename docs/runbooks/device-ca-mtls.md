@@ -634,7 +634,7 @@ journalctl -u renew-gate -f        # moi approve / cho phep / tu choi deu ghi lo
 
 #### 5.8.2 `devca.conf` — thay bản ở 5.7
 
-Bản đầy đủ: [`../../configs/nginx/sites-available/devca-mfa.conf`](../../configs/nginx/sites-available/devca-mfa.conf).
+Bản đang chạy: [`../../configs/nginx/sites-available/devca.conf`](../../configs/nginx/sites-available/devca.conf).
 
 ```nginx
 server {

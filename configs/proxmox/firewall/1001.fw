@@ -1,0 +1,12 @@
+[OPTIONS]
+
+policy_out: ACCEPT
+enable: 1
+policy_in: DROP
+
+[RULES]
+
+IN ACCEPT -source 10.0.10.12 -p tcp -dport 80
+IN ACCEPT -source 10.0.10.12 -p tcp -dport 443
+IN ACCEPT -source 10.0.10.13 -p tcp -dport 22
+

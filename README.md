@@ -109,7 +109,7 @@ docs/
     do-luong-m3.md               Detection-coverage test procedure
 evidence/2026-11-29/             Raw measurement output and screenshots (M1, M2)
 incidents/                       Post-handover incident reports, one folder per incident (report + evidence)
-configs/                         Deployed configuration (nginx, step-ca, sshd, systemd, Proxmox FW, Wazuh, Authelia)
+configs/                         Deployed configuration pulled from the hosts (nginx, step-ca, sshd, systemd, Proxmox FW, Authelia) + review notes
 scripts/                         Operational & measurement scripts (CRL refresh, renew-gate, seg-check, ttb, pnet-audit…)
 CHANGELOG.md                     Project timeline
 SECURITY.md                      What was redacted for publication

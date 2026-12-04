@@ -3,7 +3,7 @@
 # cai vao Nginx neu hop le. Canh bao qua syslog (tag device-crl) de Wazuh bat duoc.
 set -uo pipefail
 DIR=/etc/nginx/ca
-URL="https://10.0.10.21:9001/1.0/crl"   # trung voi idpURL / crlDistributionPoints
+URL="https://10.0.10.21:9001/1.0/crl"
 TMP=$(mktemp -d); trap 'rm -rf "$TMP"' EXIT
 log() { logger -t device-crl "$*"; }
 

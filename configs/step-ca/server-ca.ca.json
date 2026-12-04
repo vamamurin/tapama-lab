@@ -1,0 +1,65 @@
+{
+  "root": "/etc/step-ca/certs/root_ca.crt",
+  "federatedRoots": null,
+  "crt": "/etc/step-ca/certs/intermediate_ca.crt",
+  "key": "/etc/step-ca/secrets/intermediate_ca_key",
+  "address": ":9000",
+  "insecureAddress": "",
+  "dnsNames": [
+    "ca.tapama.cloud",
+    "10.0.10.21"
+  ],
+  "logger": {
+    "format": "text"
+  },
+  "db": {
+    "type": "badgerv2",
+    "dataSource": "/etc/step-ca/db",
+    "badgerFileLoadingMode": ""
+  },
+  "authority": {
+    "provisioners": [
+      {
+        "type": "JWK",
+        "name": "admin@tapama.cloud",
+        "key": {
+          "use": "sig",
+          "kty": "EC",
+          "kid": "6vddLst3L99Jmvl2c514X_JqnVSXZjt5lqw13Yy9wyk",
+          "crv": "P-256",
+          "alg": "ES256",
+          "x": "WonxXVko1lfWSzJoBuKIHPqK1QJ3JWDfnNz5ouJBxLM",
+          "y": "9bSEJKzm5YyE2QQw6U8G2No8b2Te8mUe5G8ftjycJQc"
+        }
+      },
+      {
+        "type": "ACME",
+        "name": "acme",
+        "claims": {
+          "enableSSHCA": true,
+          "disableRenewal": false,
+          "allowRenewalAfterExpiry": false,
+          "disableSmallstepExtensions": false,
+          "maxTLSCertDuration": "720h",
+          "defaultTLSCertDuration": "720h"
+        },
+        "options": {
+          "x509": {},
+          "ssh": {}
+        }
+      }
+    ],
+    "template": {},
+    "backdate": "1m0s"
+  },
+  "tls": {
+    "cipherSuites": [
+      "TLS_ECDHE_ECDSA_WITH_CHACHA20_POLY1305_SHA256",
+      "TLS_ECDHE_ECDSA_WITH_AES_128_GCM_SHA256"
+    ],
+    "minVersion": 1.2,
+    "maxVersion": 1.3,
+    "renegotiation": false
+  },
+  "commonName": "Step Online CA"
+}

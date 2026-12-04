@@ -1,0 +1,6 @@
+[Unit]
+Description=Nhac han chung chi thiet bi Tapama
+
+[Service]
+Type=oneshot
+ExecStart=%h/.tapama-device/renew-check.sh

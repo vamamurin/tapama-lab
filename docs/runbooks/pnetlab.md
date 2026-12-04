@@ -693,7 +693,7 @@ Mục đích: đủ node để kiểm P5 (HTML5 console) và P13 (Cloud0 bị kh
 ### 9.1 Một buổi lab
 
 ```bash
-lab-mode on          # tat 1001/1002/1005/1006, bat 1010
+lab-mode on          # tat 1001/1002/1005/1006/1007, bat 1010 (read.tapama.cloud ngung trong luc lab)
 # ... lam lab ...
 # Truoc khi tat: write memory tren router / Export CFG; Stop node; Wipe node khong can giu
 lab-mode off         # tat 1010, bat lai VM khach

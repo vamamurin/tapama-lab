@@ -18,10 +18,11 @@ Mốc chính của hệ thống, tổng hợp từ lịch sử phiên bản củ
 | 29–30/11/2026 | **Đo lường M1–M4**; đóng 2 điểm firewall tồn đọng; khôi phục chuỗi phát hiện–chặn brute-force sau khi thay Raspberry Pi | `do-luong/`, `runbooks/brute-force-detection.md` |
 | 04/12/2026 | **Sự cố:** Authelia từ chối mọi lần đăng nhập (14:04), rồi ngừng hẳn khi có người bấm quên mật khẩu (14:11); site quản trị trả 500 tới khi khởi động lại Pi (16:31). Dấu vết: Pi thiếu nguồn, ổ đĩa ngừng ghi từ tối 03/12 | `incidents/2026-12-04-authelia-outage/` |
 | 04/12/2026 | Kịch bản laptop bản 1.1; tách phân tích mật mã luồng SSH thành tài liệu riêng; đưa bằng chứng gốc M1/M2 vào repo | `runbooks/client-laptop.md`, `kien-truc/`, `evidence/` |
+| 04/12/2026 | Thay cấu hình dựng lại bằng **cấu hình lấy từ máy thật** (Nginx, step-ca, sshd bastion, Proxmox FW, Authelia, systemd, script laptop); rà soát được 21 điểm cần sửa | `configs/README.md` |
 
 ## Trạng thái (04/12/2026)
 
-Mọi runbook trong `docs/runbooks/` đã triển khai xong, kể cả gia hạn chứng chỉ thiết bị có MFA (`renew-gate`). Các máy dùng thường xuyên đã SSH được qua bastion; các máy quan trọng đã có Wazuh agent.
+Mọi runbook trong `docs/runbooks/` đã triển khai xong, kể cả gia hạn chứng chỉ thiết bị có MFA (`renew-gate`), trừ mục 12 của `ssh-ca-bastion.md` (auditd). Các máy dùng thường xuyên đã SSH được qua bastion; các máy quan trọng đã có Wazuh agent.
 
 **Đang làm tiếp:**
 
@@ -29,6 +30,7 @@ Mọi runbook trong `docs/runbooks/` đã triển khai xong, kể cả gia hạn
 
 - Cài Wazuh agent cho các máy còn lại.
 - Đưa các máy còn lại vào SSH CA (client-laptop mục 4.11).
+- Bật auditd ghi lệnh theo người trên các máy control plane và đưa vào Wazuh (ssh-ca-bastion mục 12).
 
 **Còn mở theo tài liệu tại 30/11, chưa có cập nhật mới:**
 

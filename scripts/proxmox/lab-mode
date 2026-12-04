@@ -1,9 +1,7 @@
 #!/bin/bash
-# /usr/local/sbin/lab-mode
 # lab-mode on : tat VM khach, bat PnetLab | lab-mode off : nguoc lai
-# Khong bao gio chay chong: khong du RAM, va VM 1010 chay image co y co lo hong.
 set -e
-GUESTS="1001 1002 1005 1006"; PNET=1010
+GUESTS="1001 1002 1005 1006 1007"; PNET=1010
 running() { qm status "$1" | grep -q running; }
 case "$1" in
   on)  for id in $GUESTS; do running "$id" && qm shutdown "$id" --timeout 180; done

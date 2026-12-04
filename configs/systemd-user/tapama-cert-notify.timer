@@ -1,0 +1,10 @@
+[Unit]
+Description=Kiem tra han chung chi thiet bi Tapama moi gio
+
+[Timer]
+OnStartupSec=2min
+OnCalendar=hourly
+Persistent=true
+
+[Install]
+WantedBy=timers.target

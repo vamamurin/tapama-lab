@@ -1,0 +1,13 @@
+[OPTIONS]
+
+enable: 1
+policy_out: ACCEPT
+policy_in: DROP
+
+[RULES]
+
+IN ACCEPT -source 10.0.10.12 -p tcp -dport 8080 # Nginx -> olpub PUBLIC (read.tapama.cloud)
+IN ACCEPT -source 10.0.10.12 -p tcp -dport 8082 # Nginx -> olpub ADMIN (overleaf/_pub/)
+IN ACCEPT -source 10.0.30.56 -p tcp -dport 8081 # collector VM 1006 -> ingest
+IN ACCEPT -source 10.0.10.11 -p tcp -dport 22 -log nolog # Guacamole SSH, như các tenant khác
+

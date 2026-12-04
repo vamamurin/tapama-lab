@@ -2,7 +2,7 @@
 
 > **Trạng thái:** đã khôi phục 04/12 16:31. Nguyên nhân trực tiếp đã xác định bằng log; nguyên nhân gốc (ổ đĩa của Pi ngừng ghi được do thiếu nguồn) là **giả thuyết mạnh**, còn mở các điểm ở mục 6.
 > **Ảnh hưởng:** khoảng 2 giờ 27 phút (14:04 → 16:31), toàn bộ đường quản trị: site `pfsense`, `proxmox`, `wazuh`, `portal` và việc xin chứng chỉ SSH (`ssh-login` cần Authelia). Site khách thuê không đặt sau Authelia (`flux`, `ela`, `overleaf`) không bị ảnh hưởng.
-> **Giờ:** trong tài liệu là giờ Việt Nam (+07). Log Nginx và log của Pi ghi **UTC** (chậm 7 giờ); cảnh báo Wazuh ghi +07. IP public trong bằng chứng đã thay bằng `<ip-public-N>`.
+> **Giờ:** trong tài liệu là giờ Việt Nam (+07). Log Nginx và log của Pi ghi **UTC** (chậm 7 giờ); cảnh báo Wazuh ghi +07. IP public trong bằng chứng đã thay bằng `<ip-public-N>`; serial chứng chỉ thiết bị → `<device-serial-N>`; tham số OIDC dùng một lần (`state`, `nonce`, `code_challenge`, `consent_id`) → `<redacted>`; mã dự án Overleaf → `<project-id>`.
 
 ## 1. Triệu chứng
 

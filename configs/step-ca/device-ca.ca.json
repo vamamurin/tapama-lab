@@ -1,0 +1,63 @@
+{
+  "root": "/etc/step-ca-device/certs/root_ca.crt",
+  "federatedRoots": null,
+  "crt": "/etc/step-ca-device/certs/intermediate_ca.crt",
+  "key": "/etc/step-ca-device/secrets/intermediate_ca_key",
+  "address": ":9001",
+  "insecureAddress": "",
+  "dnsNames": [
+    "10.0.10.21",
+    "devca.tapama.cloud"
+  ],
+  "crl": {
+    "idpURL": "https://10.0.10.21:9001/1.0/crl",
+    "enabled": true,
+    "generateOnRevoke": true,
+    "cacheDuration": "168h",
+    "renewPeriod": "24h"
+  },
+  "logger": {
+    "format": "text"
+  },
+  "db": {
+    "type": "badgerv2",
+    "dataSource": "/etc/step-ca-device/db",
+    "badgerFileLoadingMode": ""
+  },
+  "authority": {
+    "provisioners": [
+      {
+        "type": "JWK",
+        "name": "devices-admin",
+        "key": {
+          "use": "sig",
+          "kty": "EC",
+          "kid": "wN4HUcZI15oKAZfHUzzI1I5UWmgaiSmz0HpqCjlAvio",
+          "crv": "P-256",
+          "alg": "ES256",
+          "x": "qBu9yLgvD_pje1HLXxolKoF66jytTpNYqXCpXiUhbXk",
+          "y": "uFey2hpdnTX7kOt9lwwV1Kx-qObGbm8MWISNQTTZpkg"
+        },
+        "claims": {
+          "minTLSCertDuration": "1h",
+          "maxTLSCertDuration": "2160h",
+          "defaultTLSCertDuration": "2160h"
+        },
+        "options": {
+          "x509": {
+            "templateFile": "/etc/step-ca-device/templates/device-leaf.tpl"
+          }
+        }
+      }
+    ]
+  },
+  "tls": {
+    "cipherSuites": [
+      "TLS_ECDHE_ECDSA_WITH_CHACHA20_POLY1305_SHA256",
+      "TLS_ECDHE_ECDSA_WITH_AES_128_GCM_SHA256"
+    ],
+    "minVersion": 1.2,
+    "maxVersion": 1.3,
+    "renegotiation": false
+  }
+}

@@ -1,0 +1,11 @@
+[OPTIONS]
+
+enable: 1
+
+[RULES]
+
+IN ACCEPT -source 10.0.10.20 -p tcp -dport 22 -log nolog
+IN ACCEPT -source 10.0.10.12 -p tcp -dport 9001 -log nolog # Nginx -> Device CA (CRL) - NO DELETE
+IN ACCEPT -source 10.0.10.12 -p tcp -dport 9000 -log nolog # Nginx -> step-ca (gia hạn cert)
+IN ACCEPT -source 10.0.10.11 -p tcp -dport 22 -log nolog
+
