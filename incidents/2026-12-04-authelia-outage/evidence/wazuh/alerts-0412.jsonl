@@ -1,0 +1,196 @@
+{"ts":"2026-12-04T07:00:10.565+0700","id":"506","lvl":3,"agent":"authelia-pi","src":null,"desc":"Wazuh agent stopped."}
+{"ts":"2026-12-04T14:04:45.066+0700","id":"100120","lvl":5,"agent":"nginx-prod-01","src":"<ip-public-1>","desc":"Authelia login: HTTP 401 tu <ip-public-1>"}
+{"ts":"2026-12-04T14:04:59.067+0700","id":"100120","lvl":5,"agent":"nginx-prod-01","src":"<ip-public-1>","desc":"Authelia login: HTTP 401 tu <ip-public-1>"}
+{"ts":"2026-12-04T14:05:17.069+0700","id":"100120","lvl":5,"agent":"nginx-prod-01","src":"<ip-public-1>","desc":"Authelia login: HTTP 401 tu <ip-public-1>"}
+{"ts":"2026-12-04T14:06:19.073+0700","id":"100120","lvl":5,"agent":"nginx-prod-01","src":"<ip-public-2>","desc":"Authelia login: HTTP 401 tu <ip-public-2>"}
+{"ts":"2026-12-04T14:06:35.074+0700","id":"100120","lvl":5,"agent":"nginx-prod-01","src":"<ip-public-2>","desc":"Authelia login: HTTP 401 tu <ip-public-2>"}
+{"ts":"2026-12-04T14:07:17.077+0700","id":"100120","lvl":5,"agent":"nginx-prod-01","src":"<ip-public-2>","desc":"Authelia login: HTTP 401 tu <ip-public-2>"}
+{"ts":"2026-12-04T14:08:29.081+0700","id":"100120","lvl":5,"agent":"nginx-prod-01","src":"<ip-public-2>","desc":"Authelia login: HTTP 401 tu <ip-public-2>"}
+{"ts":"2026-12-04T14:09:39.085+0700","id":"100120","lvl":5,"agent":"nginx-prod-01","src":"<ip-public-2>","desc":"Authelia login: HTTP 401 tu <ip-public-2>"}
+{"ts":"2026-12-04T14:11:13.091+0700","id":"100120","lvl":5,"agent":"nginx-prod-01","src":"<ip-public-2>","desc":"Authelia login: HTTP 401 tu <ip-public-2>"}
+{"ts":"2026-12-04T14:11:37.112+0700","id":"100120","lvl":5,"agent":"nginx-prod-01","src":"<ip-public-2>","desc":"Authelia login: HTTP 401 tu <ip-public-2>"}
+{"ts":"2026-12-04T16:31:36.273+0700","id":"503","lvl":3,"agent":"authelia-pi","src":null,"desc":"Wazuh agent started."}
+{"ts":"2026-12-04T16:31:40.514+0700","id":"533","lvl":7,"agent":"authelia-pi","src":null,"desc":"Listened ports status (netstat) changed (new port opened or closed)."}
+{"ts":"2026-12-04T16:31:42.830+0700","id":"510","lvl":7,"agent":"authelia-pi","src":null,"desc":"Host-based anomaly detection event (rootcheck)."}
+{"ts":"2026-12-04T16:31:42.902+0700","id":"510","lvl":7,"agent":"authelia-pi","src":null,"desc":"Host-based anomaly detection event (rootcheck)."}
+{"ts":"2026-12-04T16:31:42.980+0700","id":"510","lvl":7,"agent":"authelia-pi","src":null,"desc":"Host-based anomaly detection event (rootcheck)."}
+{"ts":"2026-12-04T16:31:48.049+0700","id":"510","lvl":7,"agent":"authelia-pi","src":null,"desc":"Host-based anomaly detection event (rootcheck)."}
+{"ts":"2026-12-04T16:31:48.096+0700","id":"510","lvl":7,"agent":"authelia-pi","src":null,"desc":"Host-based anomaly detection event (rootcheck)."}
+{"ts":"2026-12-04T16:31:48.133+0700","id":"510","lvl":7,"agent":"authelia-pi","src":null,"desc":"Host-based anomaly detection event (rootcheck)."}
+{"ts":"2026-12-04T16:32:18.072+0700","id":"19004","lvl":7,"agent":"authelia-pi","src":null,"desc":"SCA summary: Center for Internet Security Debian Linux 13 Benchmark: Score less than 50% (42)"}
+{"ts":"2026-12-04T16:32:27.255+0700","id":"19004","lvl":7,"agent":"authelia-pi","src":null,"desc":"SCA summary: Center for Internet Security Debian Linux 13 Benchmark: Score less than 50% (42)"}
+{"ts":"2026-12-04T16:37:44.510+0700","id":"533","lvl":7,"agent":"authelia-pi","src":null,"desc":"Listened ports status (netstat) changed (new port opened or closed)."}
+{"ts":"2026-12-04T16:51:42.617+0700","id":"5501","lvl":3,"agent":"authelia-pi","src":null,"desc":"PAM: Login session opened."}
+{"ts":"2026-12-04T16:51:44.624+0700","id":"5501","lvl":3,"agent":"authelia-pi","src":null,"desc":"PAM: Login session opened."}
+{"ts":"2026-12-04T16:52:00.627+0700","id":"5557","lvl":5,"agent":"authelia-pi","src":null,"desc":"unix_chkpwd: Password check failed."}
+{"ts":"2026-12-04T16:52:00.628+0700","id":"5503","lvl":5,"agent":"authelia-pi","src":null,"desc":"PAM: User login failed."}
+{"ts":"2026-12-04T16:52:16.629+0700","id":"5402","lvl":3,"agent":"authelia-pi","src":null,"desc":"Successful sudo to ROOT executed."}
+{"ts":"2026-12-04T16:52:16.674+0700","id":"5501","lvl":3,"agent":"authelia-pi","src":null,"desc":"PAM: Login session opened."}
+{"ts":"2026-12-04T16:52:16.674+0700","id":"5502","lvl":3,"agent":"authelia-pi","src":null,"desc":"PAM: Login session closed."}
+{"ts":"2026-12-04T16:52:32.631+0700","id":"5402","lvl":3,"agent":"authelia-pi","src":null,"desc":"Successful sudo to ROOT executed."}
+{"ts":"2026-12-04T16:52:32.675+0700","id":"5501","lvl":3,"agent":"authelia-pi","src":null,"desc":"PAM: Login session opened."}
+{"ts":"2026-12-04T16:52:32.676+0700","id":"5502","lvl":3,"agent":"authelia-pi","src":null,"desc":"PAM: Login session closed."}
+{"ts":"2026-12-04T16:52:34.632+0700","id":"5402","lvl":3,"agent":"authelia-pi","src":null,"desc":"Successful sudo to ROOT executed."}
+{"ts":"2026-12-04T16:52:34.633+0700","id":"5501","lvl":3,"agent":"authelia-pi","src":null,"desc":"PAM: Login session opened."}
+{"ts":"2026-12-04T16:52:34.634+0700","id":"5502","lvl":3,"agent":"authelia-pi","src":null,"desc":"PAM: Login session closed."}
+{"ts":"2026-12-04T16:53:40.638+0700","id":"5715","lvl":3,"agent":"authelia-pi","src":"10.0.10.11","desc":"sshd: authentication success."}
+{"ts":"2026-12-04T16:53:40.683+0700","id":"5501","lvl":3,"agent":"authelia-pi","src":null,"desc":"PAM: Login session opened."}
+{"ts":"2026-12-04T16:55:44.675+0700","id":"533","lvl":7,"agent":"authelia-pi","src":null,"desc":"Listened ports status (netstat) changed (new port opened or closed)."}
+{"ts":"2026-12-04T16:58:54.663+0700","id":"5402","lvl":3,"agent":"authelia-pi","src":null,"desc":"Successful sudo to ROOT executed."}
+{"ts":"2026-12-04T16:58:54.705+0700","id":"5501","lvl":3,"agent":"authelia-pi","src":null,"desc":"PAM: Login session opened."}
+{"ts":"2026-12-04T17:00:24.671+0700","id":"5502","lvl":3,"agent":"authelia-pi","src":null,"desc":"PAM: Login session closed."}
+{"ts":"2026-12-04T17:00:24.718+0700","id":"5402","lvl":3,"agent":"authelia-pi","src":null,"desc":"Successful sudo to ROOT executed."}
+{"ts":"2026-12-04T17:00:24.718+0700","id":"5501","lvl":3,"agent":"authelia-pi","src":null,"desc":"PAM: Login session opened."}
+{"ts":"2026-12-04T17:01:40.688+0700","id":"2904","lvl":7,"agent":"authelia-pi","src":null,"desc":"Dpkg (Debian Package) half configured."}
+{"ts":"2026-12-04T17:01:44.695+0700","id":"2904","lvl":7,"agent":"authelia-pi","src":null,"desc":"Dpkg (Debian Package) half configured."}
+{"ts":"2026-12-04T17:01:44.697+0700","id":"2902","lvl":7,"agent":"authelia-pi","src":null,"desc":"New dpkg (Debian Package) installed."}
+{"ts":"2026-12-04T17:01:48.671+0700","id":"2904","lvl":7,"agent":"authelia-pi","src":null,"desc":"Dpkg (Debian Package) half configured."}
+{"ts":"2026-12-04T17:01:48.686+0700","id":"2904","lvl":7,"agent":"authelia-pi","src":null,"desc":"Dpkg (Debian Package) half configured."}
+{"ts":"2026-12-04T17:01:48.688+0700","id":"2902","lvl":7,"agent":"authelia-pi","src":null,"desc":"New dpkg (Debian Package) installed."}
+{"ts":"2026-12-04T17:01:53.219+0700","id":"2904","lvl":7,"agent":"authelia-pi","src":null,"desc":"Dpkg (Debian Package) half configured."}
+{"ts":"2026-12-04T17:01:53.229+0700","id":"2904","lvl":7,"agent":"authelia-pi","src":null,"desc":"Dpkg (Debian Package) half configured."}
+{"ts":"2026-12-04T17:01:54.673+0700","id":"2904","lvl":7,"agent":"authelia-pi","src":null,"desc":"Dpkg (Debian Package) half configured."}
+{"ts":"2026-12-04T17:01:56.673+0700","id":"2904","lvl":7,"agent":"authelia-pi","src":null,"desc":"Dpkg (Debian Package) half configured."}
+{"ts":"2026-12-04T17:01:59.076+0700","id":"2904","lvl":7,"agent":"authelia-pi","src":null,"desc":"Dpkg (Debian Package) half configured."}
+{"ts":"2026-12-04T17:02:00.676+0700","id":"2904","lvl":7,"agent":"authelia-pi","src":null,"desc":"Dpkg (Debian Package) half configured."}
+{"ts":"2026-12-04T17:02:00.678+0700","id":"2902","lvl":7,"agent":"authelia-pi","src":null,"desc":"New dpkg (Debian Package) installed."}
+{"ts":"2026-12-04T17:02:02.673+0700","id":"2904","lvl":7,"agent":"authelia-pi","src":null,"desc":"Dpkg (Debian Package) half configured."}
+{"ts":"2026-12-04T17:02:04.678+0700","id":"2904","lvl":7,"agent":"authelia-pi","src":null,"desc":"Dpkg (Debian Package) half configured."}
+{"ts":"2026-12-04T17:02:04.680+0700","id":"2902","lvl":7,"agent":"authelia-pi","src":null,"desc":"New dpkg (Debian Package) installed."}
+{"ts":"2026-12-04T17:02:06.879+0700","id":"2904","lvl":7,"agent":"authelia-pi","src":null,"desc":"Dpkg (Debian Package) half configured."}
+{"ts":"2026-12-04T17:02:08.678+0700","id":"2904","lvl":7,"agent":"authelia-pi","src":null,"desc":"Dpkg (Debian Package) half configured."}
+{"ts":"2026-12-04T17:02:08.680+0700","id":"2902","lvl":7,"agent":"authelia-pi","src":null,"desc":"New dpkg (Debian Package) installed."}
+{"ts":"2026-12-04T17:02:10.676+0700","id":"2904","lvl":7,"agent":"authelia-pi","src":null,"desc":"Dpkg (Debian Package) half configured."}
+{"ts":"2026-12-04T17:02:14.677+0700","id":"2904","lvl":7,"agent":"authelia-pi","src":null,"desc":"Dpkg (Debian Package) half configured."}
+{"ts":"2026-12-04T17:02:14.696+0700","id":"2904","lvl":7,"agent":"authelia-pi","src":null,"desc":"Dpkg (Debian Package) half configured."}
+{"ts":"2026-12-04T17:02:14.713+0700","id":"2902","lvl":7,"agent":"authelia-pi","src":null,"desc":"New dpkg (Debian Package) installed."}
+{"ts":"2026-12-04T17:02:16.678+0700","id":"2904","lvl":7,"agent":"authelia-pi","src":null,"desc":"Dpkg (Debian Package) half configured."}
+{"ts":"2026-12-04T17:02:46.723+0700","id":"2904","lvl":7,"agent":"authelia-pi","src":null,"desc":"Dpkg (Debian Package) half configured."}
+{"ts":"2026-12-04T17:02:56.679+0700","id":"2902","lvl":7,"agent":"authelia-pi","src":null,"desc":"New dpkg (Debian Package) installed."}
+{"ts":"2026-12-04T17:02:58.681+0700","id":"2904","lvl":7,"agent":"authelia-pi","src":null,"desc":"Dpkg (Debian Package) half configured."}
+{"ts":"2026-12-04T17:02:58.691+0700","id":"2904","lvl":7,"agent":"authelia-pi","src":null,"desc":"Dpkg (Debian Package) half configured."}
+{"ts":"2026-12-04T17:03:00.686+0700","id":"2904","lvl":7,"agent":"authelia-pi","src":null,"desc":"Dpkg (Debian Package) half configured."}
+{"ts":"2026-12-04T17:03:00.688+0700","id":"2902","lvl":7,"agent":"authelia-pi","src":null,"desc":"New dpkg (Debian Package) installed."}
+{"ts":"2026-12-04T17:03:00.695+0700","id":"2904","lvl":7,"agent":"authelia-pi","src":null,"desc":"Dpkg (Debian Package) half configured."}
+{"ts":"2026-12-04T17:03:00.696+0700","id":"2902","lvl":7,"agent":"authelia-pi","src":null,"desc":"New dpkg (Debian Package) installed."}
+{"ts":"2026-12-04T17:03:00.703+0700","id":"2904","lvl":7,"agent":"authelia-pi","src":null,"desc":"Dpkg (Debian Package) half configured."}
+{"ts":"2026-12-04T17:03:00.705+0700","id":"2902","lvl":7,"agent":"authelia-pi","src":null,"desc":"New dpkg (Debian Package) installed."}
+{"ts":"2026-12-04T17:03:00.711+0700","id":"2904","lvl":7,"agent":"authelia-pi","src":null,"desc":"Dpkg (Debian Package) half configured."}
+{"ts":"2026-12-04T17:03:00.713+0700","id":"2902","lvl":7,"agent":"authelia-pi","src":null,"desc":"New dpkg (Debian Package) installed."}
+{"ts":"2026-12-04T17:03:00.720+0700","id":"2904","lvl":7,"agent":"authelia-pi","src":null,"desc":"Dpkg (Debian Package) half configured."}
+{"ts":"2026-12-04T17:03:00.722+0700","id":"2902","lvl":7,"agent":"authelia-pi","src":null,"desc":"New dpkg (Debian Package) installed."}
+{"ts":"2026-12-04T17:03:00.728+0700","id":"2904","lvl":7,"agent":"authelia-pi","src":null,"desc":"Dpkg (Debian Package) half configured."}
+{"ts":"2026-12-04T17:03:00.730+0700","id":"2902","lvl":7,"agent":"authelia-pi","src":null,"desc":"New dpkg (Debian Package) installed."}
+{"ts":"2026-12-04T17:03:00.736+0700","id":"2904","lvl":7,"agent":"authelia-pi","src":null,"desc":"Dpkg (Debian Package) half configured."}
+{"ts":"2026-12-04T17:03:00.738+0700","id":"2902","lvl":7,"agent":"authelia-pi","src":null,"desc":"New dpkg (Debian Package) installed."}
+{"ts":"2026-12-04T17:03:00.743+0700","id":"2904","lvl":7,"agent":"authelia-pi","src":null,"desc":"Dpkg (Debian Package) half configured."}
+{"ts":"2026-12-04T17:03:18.721+0700","id":"2902","lvl":7,"agent":"authelia-pi","src":null,"desc":"New dpkg (Debian Package) installed."}
+{"ts":"2026-12-04T17:03:20.685+0700","id":"2904","lvl":7,"agent":"authelia-pi","src":null,"desc":"Dpkg (Debian Package) half configured."}
+{"ts":"2026-12-04T17:03:20.687+0700","id":"2902","lvl":7,"agent":"authelia-pi","src":null,"desc":"New dpkg (Debian Package) installed."}
+{"ts":"2026-12-04T17:03:24.692+0700","id":"5502","lvl":3,"agent":"authelia-pi","src":null,"desc":"PAM: Login session closed."}
+{"ts":"2026-12-04T17:09:46.732+0700","id":"5402","lvl":3,"agent":"authelia-pi","src":null,"desc":"Successful sudo to ROOT executed."}
+{"ts":"2026-12-04T17:09:46.774+0700","id":"5501","lvl":3,"agent":"authelia-pi","src":null,"desc":"PAM: Login session opened."}
+{"ts":"2026-12-04T17:09:46.775+0700","id":"5502","lvl":3,"agent":"authelia-pi","src":null,"desc":"PAM: Login session closed."}
+{"ts":"2026-12-04T17:12:54.747+0700","id":"5402","lvl":3,"agent":"authelia-pi","src":null,"desc":"Successful sudo to ROOT executed."}
+{"ts":"2026-12-04T17:12:54.748+0700","id":"5501","lvl":3,"agent":"authelia-pi","src":null,"desc":"PAM: Login session opened."}
+{"ts":"2026-12-04T17:12:54.750+0700","id":"5502","lvl":3,"agent":"authelia-pi","src":null,"desc":"PAM: Login session closed."}
+{"ts":"2026-12-04T17:13:00.748+0700","id":"5402","lvl":3,"agent":"authelia-pi","src":null,"desc":"Successful sudo to ROOT executed."}
+{"ts":"2026-12-04T17:13:00.749+0700","id":"5501","lvl":3,"agent":"authelia-pi","src":null,"desc":"PAM: Login session opened."}
+{"ts":"2026-12-04T17:13:00.751+0700","id":"5502","lvl":3,"agent":"authelia-pi","src":null,"desc":"PAM: Login session closed."}
+{"ts":"2026-12-04T17:13:04.750+0700","id":"5402","lvl":3,"agent":"authelia-pi","src":null,"desc":"Successful sudo to ROOT executed."}
+{"ts":"2026-12-04T17:13:04.751+0700","id":"5501","lvl":3,"agent":"authelia-pi","src":null,"desc":"PAM: Login session opened."}
+{"ts":"2026-12-04T17:13:04.753+0700","id":"5502","lvl":3,"agent":"authelia-pi","src":null,"desc":"PAM: Login session closed."}
+{"ts":"2026-12-04T17:15:16.824+0700","id":"5402","lvl":3,"agent":"authelia-pi","src":null,"desc":"Successful sudo to ROOT executed."}
+{"ts":"2026-12-04T17:15:16.866+0700","id":"5502","lvl":3,"agent":"authelia-pi","src":null,"desc":"PAM: Login session closed."}
+{"ts":"2026-12-04T17:15:16.866+0700","id":"5501","lvl":3,"agent":"authelia-pi","src":null,"desc":"PAM: Login session opened."}
+{"ts":"2026-12-04T17:15:22.825+0700","id":"5402","lvl":3,"agent":"authelia-pi","src":null,"desc":"Successful sudo to ROOT executed."}
+{"ts":"2026-12-04T17:15:22.826+0700","id":"5501","lvl":3,"agent":"authelia-pi","src":null,"desc":"PAM: Login session opened."}
+{"ts":"2026-12-04T17:15:22.827+0700","id":"5502","lvl":3,"agent":"authelia-pi","src":null,"desc":"PAM: Login session closed."}
+{"ts":"2026-12-04T17:15:30.826+0700","id":"5402","lvl":3,"agent":"authelia-pi","src":null,"desc":"Successful sudo to ROOT executed."}
+{"ts":"2026-12-04T17:15:30.870+0700","id":"5501","lvl":3,"agent":"authelia-pi","src":null,"desc":"PAM: Login session opened."}
+{"ts":"2026-12-04T17:15:30.870+0700","id":"5502","lvl":3,"agent":"authelia-pi","src":null,"desc":"PAM: Login session closed."}
+{"ts":"2026-12-04T17:21:14.855+0700","id":"5402","lvl":3,"agent":"authelia-pi","src":null,"desc":"Successful sudo to ROOT executed."}
+{"ts":"2026-12-04T17:21:14.899+0700","id":"5402","lvl":3,"agent":"authelia-pi","src":null,"desc":"Successful sudo to ROOT executed."}
+{"ts":"2026-12-04T17:21:14.899+0700","id":"5501","lvl":3,"agent":"authelia-pi","src":null,"desc":"PAM: Login session opened."}
+{"ts":"2026-12-04T17:21:14.900+0700","id":"5502","lvl":3,"agent":"authelia-pi","src":null,"desc":"PAM: Login session closed."}
+{"ts":"2026-12-04T17:21:14.899+0700","id":"5501","lvl":3,"agent":"authelia-pi","src":null,"desc":"PAM: Login session opened."}
+{"ts":"2026-12-04T17:21:16.878+0700","id":"5502","lvl":3,"agent":"authelia-pi","src":null,"desc":"PAM: Login session closed."}
+{"ts":"2026-12-04T17:21:36.908+0700","id":"5502","lvl":3,"agent":"authelia-pi","src":null,"desc":"PAM: Login session closed."}
+{"ts":"2026-12-04T17:21:54.865+0700","id":"5557","lvl":5,"agent":"authelia-pi","src":null,"desc":"unix_chkpwd: Password check failed."}
+{"ts":"2026-12-04T17:21:54.910+0700","id":"5503","lvl":5,"agent":"authelia-pi","src":"10.0.10.11","desc":"PAM: User login failed."}
+{"ts":"2026-12-04T17:21:56.865+0700","id":"5760","lvl":5,"agent":"authelia-pi","src":"10.0.10.11","desc":"sshd: authentication failed."}
+{"ts":"2026-12-04T17:22:00.867+0700","id":"5715","lvl":3,"agent":"authelia-pi","src":"10.0.10.11","desc":"sshd: authentication success."}
+{"ts":"2026-12-04T17:22:00.868+0700","id":"5501","lvl":3,"agent":"authelia-pi","src":null,"desc":"PAM: Login session opened."}
+{"ts":"2026-12-04T17:22:00.878+0700","id":"5502","lvl":3,"agent":"authelia-pi","src":null,"desc":"PAM: Login session closed."}
+{"ts":"2026-12-04T17:25:40.885+0700","id":"5715","lvl":3,"agent":"authelia-pi","src":"10.0.10.11","desc":"sshd: authentication success."}
+{"ts":"2026-12-04T17:25:40.930+0700","id":"5501","lvl":3,"agent":"authelia-pi","src":null,"desc":"PAM: Login session opened."}
+{"ts":"2026-12-04T17:32:02.708+0700","id":"23502","lvl":3,"agent":"authelia-pi","src":null,"desc":"The CVE-2026-53613 that affected bsdextrautils was solved due to an update in the agent or feed."}
+{"ts":"2026-12-04T17:32:02.719+0700","id":"23502","lvl":3,"agent":"authelia-pi","src":null,"desc":"The CVE-2026-53614 that affected bsdextrautils was solved due to an update in the agent or feed."}
+{"ts":"2026-12-04T17:32:02.729+0700","id":"23502","lvl":3,"agent":"authelia-pi","src":null,"desc":"The CVE-2026-53612 that affected bsdextrautils was solved due to an update in the agent or feed."}
+{"ts":"2026-12-04T17:32:02.740+0700","id":"23502","lvl":3,"agent":"authelia-pi","src":null,"desc":"The CVE-2026-27456 that affected bsdextrautils was solved due to an update in the agent or feed."}
+{"ts":"2026-12-04T17:32:02.751+0700","id":"23502","lvl":3,"agent":"authelia-pi","src":null,"desc":"The CVE-2026-13595 that affected bsdextrautils was solved due to an update in the agent or feed."}
+{"ts":"2026-12-04T17:32:02.761+0700","id":"23502","lvl":3,"agent":"authelia-pi","src":null,"desc":"The CVE-2026-53613 that affected bsdutils was solved due to an update in the agent or feed."}
+{"ts":"2026-12-04T17:32:02.772+0700","id":"23502","lvl":3,"agent":"authelia-pi","src":null,"desc":"The CVE-2026-53614 that affected bsdutils was solved due to an update in the agent or feed."}
+{"ts":"2026-12-04T17:32:02.782+0700","id":"23502","lvl":3,"agent":"authelia-pi","src":null,"desc":"The CVE-2026-53612 that affected bsdutils was solved due to an update in the agent or feed."}
+{"ts":"2026-12-04T17:32:02.864+0700","id":"23502","lvl":3,"agent":"authelia-pi","src":null,"desc":"The CVE-2026-27456 that affected bsdutils was solved due to an update in the agent or feed."}
+{"ts":"2026-12-04T17:32:02.864+0700","id":"23502","lvl":3,"agent":"authelia-pi","src":null,"desc":"The CVE-2026-13595 that affected bsdutils was solved due to an update in the agent or feed."}
+{"ts":"2026-12-04T17:32:02.865+0700","id":"23502","lvl":3,"agent":"authelia-pi","src":null,"desc":"The CVE-2026-53613 that affected eject was solved due to an update in the agent or feed."}
+{"ts":"2026-12-04T17:32:02.865+0700","id":"23502","lvl":3,"agent":"authelia-pi","src":null,"desc":"The CVE-2026-53614 that affected eject was solved due to an update in the agent or feed."}
+{"ts":"2026-12-04T17:32:02.865+0700","id":"23502","lvl":3,"agent":"authelia-pi","src":null,"desc":"The CVE-2026-53612 that affected eject was solved due to an update in the agent or feed."}
+{"ts":"2026-12-04T17:32:02.865+0700","id":"23502","lvl":3,"agent":"authelia-pi","src":null,"desc":"The CVE-2026-27456 that affected eject was solved due to an update in the agent or feed."}
+{"ts":"2026-12-04T17:32:02.870+0700","id":"23502","lvl":3,"agent":"authelia-pi","src":null,"desc":"The CVE-2026-13595 that affected eject was solved due to an update in the agent or feed."}
+{"ts":"2026-12-04T17:32:02.928+0700","id":"23502","lvl":3,"agent":"authelia-pi","src":null,"desc":"The CVE-2026-53613 that affected fdisk was solved due to an update in the agent or feed."}
+{"ts":"2026-12-04T17:32:02.939+0700","id":"23502","lvl":3,"agent":"authelia-pi","src":null,"desc":"The CVE-2026-53614 that affected fdisk was solved due to an update in the agent or feed."}
+{"ts":"2026-12-04T17:32:02.950+0700","id":"23502","lvl":3,"agent":"authelia-pi","src":null,"desc":"The CVE-2026-53612 that affected fdisk was solved due to an update in the agent or feed."}
+{"ts":"2026-12-04T17:32:03.010+0700","id":"23502","lvl":3,"agent":"authelia-pi","src":null,"desc":"The CVE-2026-13595 that affected fdisk was solved due to an update in the agent or feed."}
+{"ts":"2026-12-04T17:32:03.010+0700","id":"23502","lvl":3,"agent":"authelia-pi","src":null,"desc":"The CVE-2026-27456 that affected fdisk was solved due to an update in the agent or feed."}
+{"ts":"2026-12-04T17:32:03.029+0700","id":"23502","lvl":3,"agent":"authelia-pi","src":null,"desc":"The CVE-2026-53613 that affected libblkid1 was solved due to an update in the agent or feed."}
+{"ts":"2026-12-04T17:32:03.039+0700","id":"23502","lvl":3,"agent":"authelia-pi","src":null,"desc":"The CVE-2026-53614 that affected libblkid1 was solved due to an update in the agent or feed."}
+{"ts":"2026-12-04T17:32:03.050+0700","id":"23502","lvl":3,"agent":"authelia-pi","src":null,"desc":"The CVE-2026-53612 that affected libblkid1 was solved due to an update in the agent or feed."}
+{"ts":"2026-12-04T17:32:03.061+0700","id":"23502","lvl":3,"agent":"authelia-pi","src":null,"desc":"The CVE-2026-27456 that affected libblkid1 was solved due to an update in the agent or feed."}
+{"ts":"2026-12-04T17:32:03.071+0700","id":"23502","lvl":3,"agent":"authelia-pi","src":null,"desc":"The CVE-2026-13595 that affected libblkid1 was solved due to an update in the agent or feed."}
+{"ts":"2026-12-04T17:32:03.130+0700","id":"23502","lvl":3,"agent":"authelia-pi","src":null,"desc":"The CVE-2026-53613 that affected libfdisk1 was solved due to an update in the agent or feed."}
+{"ts":"2026-12-04T17:32:03.187+0700","id":"23502","lvl":3,"agent":"authelia-pi","src":null,"desc":"The CVE-2026-53614 that affected libfdisk1 was solved due to an update in the agent or feed."}
+{"ts":"2026-12-04T17:32:03.187+0700","id":"23502","lvl":3,"agent":"authelia-pi","src":null,"desc":"The CVE-2026-53612 that affected libfdisk1 was solved due to an update in the agent or feed."}
+{"ts":"2026-12-04T17:32:03.188+0700","id":"23502","lvl":3,"agent":"authelia-pi","src":null,"desc":"The CVE-2026-27456 that affected libfdisk1 was solved due to an update in the agent or feed."}
+{"ts":"2026-12-04T17:32:03.188+0700","id":"23502","lvl":3,"agent":"authelia-pi","src":null,"desc":"The CVE-2026-13595 that affected libfdisk1 was solved due to an update in the agent or feed."}
+{"ts":"2026-12-04T17:32:03.234+0700","id":"23502","lvl":3,"agent":"authelia-pi","src":null,"desc":"The CVE-2026-53613 that affected liblastlog2-2 was solved due to an update in the agent or feed."}
+{"ts":"2026-12-04T17:32:03.244+0700","id":"23502","lvl":3,"agent":"authelia-pi","src":null,"desc":"The CVE-2026-53614 that affected liblastlog2-2 was solved due to an update in the agent or feed."}
+{"ts":"2026-12-04T17:32:03.255+0700","id":"23502","lvl":3,"agent":"authelia-pi","src":null,"desc":"The CVE-2026-53612 that affected liblastlog2-2 was solved due to an update in the agent or feed."}
+{"ts":"2026-12-04T17:32:03.266+0700","id":"23502","lvl":3,"agent":"authelia-pi","src":null,"desc":"The CVE-2026-27456 that affected liblastlog2-2 was solved due to an update in the agent or feed."}
+{"ts":"2026-12-04T17:32:03.276+0700","id":"23502","lvl":3,"agent":"authelia-pi","src":null,"desc":"The CVE-2026-13595 that affected liblastlog2-2 was solved due to an update in the agent or feed."}
+{"ts":"2026-12-04T17:32:03.331+0700","id":"23502","lvl":3,"agent":"authelia-pi","src":null,"desc":"The CVE-2026-53613 that affected libmount1 was solved due to an update in the agent or feed."}
+{"ts":"2026-12-04T17:32:03.342+0700","id":"23502","lvl":3,"agent":"authelia-pi","src":null,"desc":"The CVE-2026-53614 that affected libmount1 was solved due to an update in the agent or feed."}
+{"ts":"2026-12-04T17:32:03.352+0700","id":"23502","lvl":3,"agent":"authelia-pi","src":null,"desc":"The CVE-2026-53612 that affected libmount1 was solved due to an update in the agent or feed."}
+{"ts":"2026-12-04T17:32:03.363+0700","id":"23502","lvl":3,"agent":"authelia-pi","src":null,"desc":"The CVE-2026-27456 that affected libmount1 was solved due to an update in the agent or feed."}
+{"ts":"2026-12-04T17:32:03.373+0700","id":"23502","lvl":3,"agent":"authelia-pi","src":null,"desc":"The CVE-2026-13595 that affected libmount1 was solved due to an update in the agent or feed."}
+{"ts":"2026-12-04T17:32:03.432+0700","id":"23502","lvl":3,"agent":"authelia-pi","src":null,"desc":"The CVE-2026-53613 that affected libsmartcols1 was solved due to an update in the agent or feed."}
+{"ts":"2026-12-04T17:32:03.443+0700","id":"23502","lvl":3,"agent":"authelia-pi","src":null,"desc":"The CVE-2026-53614 that affected libsmartcols1 was solved due to an update in the agent or feed."}
+{"ts":"2026-12-04T17:32:03.453+0700","id":"23502","lvl":3,"agent":"authelia-pi","src":null,"desc":"The CVE-2026-53612 that affected libsmartcols1 was solved due to an update in the agent or feed."}
+{"ts":"2026-12-04T17:32:03.464+0700","id":"23502","lvl":3,"agent":"authelia-pi","src":null,"desc":"The CVE-2026-27456 that affected libsmartcols1 was solved due to an update in the agent or feed."}
+{"ts":"2026-12-04T17:32:03.475+0700","id":"23502","lvl":3,"agent":"authelia-pi","src":null,"desc":"The CVE-2026-13595 that affected libsmartcols1 was solved due to an update in the agent or feed."}
+{"ts":"2026-12-04T17:32:03.534+0700","id":"23502","lvl":3,"agent":"authelia-pi","src":null,"desc":"The CVE-2026-53613 that affected libuuid1 was solved due to an update in the agent or feed."}
+{"ts":"2026-12-04T17:32:03.546+0700","id":"23502","lvl":3,"agent":"authelia-pi","src":null,"desc":"The CVE-2026-53614 that affected libuuid1 was solved due to an update in the agent or feed."}
+{"ts":"2026-12-04T17:32:03.556+0700","id":"23502","lvl":3,"agent":"authelia-pi","src":null,"desc":"The CVE-2026-53612 that affected libuuid1 was solved due to an update in the agent or feed."}
+{"ts":"2026-12-04T17:32:03.567+0700","id":"23502","lvl":3,"agent":"authelia-pi","src":null,"desc":"The CVE-2026-27456 that affected libuuid1 was solved due to an update in the agent or feed."}
+{"ts":"2026-12-04T17:32:03.578+0700","id":"23502","lvl":3,"agent":"authelia-pi","src":null,"desc":"The CVE-2026-13595 that affected libuuid1 was solved due to an update in the agent or feed."}
+{"ts":"2026-12-04T17:32:03.636+0700","id":"23502","lvl":3,"agent":"authelia-pi","src":null,"desc":"The CVE-2026-53613 that affected login was solved due to an update in the agent or feed."}
+{"ts":"2026-12-04T17:32:03.647+0700","id":"23502","lvl":3,"agent":"authelia-pi","src":null,"desc":"The CVE-2026-53614 that affected login was solved due to an update in the agent or feed."}
+{"ts":"2026-12-04T17:32:03.658+0700","id":"23502","lvl":3,"agent":"authelia-pi","src":null,"desc":"The CVE-2026-53612 that affected login was solved due to an update in the agent or feed."}
+{"ts":"2026-12-04T17:32:03.668+0700","id":"23502","lvl":3,"agent":"authelia-pi","src":null,"desc":"The CVE-2026-27456 that affected login was solved due to an update in the agent or feed."}
+{"ts":"2026-12-04T17:32:03.679+0700","id":"23502","lvl":3,"agent":"authelia-pi","src":null,"desc":"The CVE-2026-13595 that affected login was solved due to an update in the agent or feed."}
+{"ts":"2026-12-04T17:32:03.736+0700","id":"23502","lvl":3,"agent":"authelia-pi","src":null,"desc":"The CVE-2026-53613 that affected mount was solved due to an update in the agent or feed."}
+{"ts":"2026-12-04T17:32:03.746+0700","id":"23502","lvl":3,"agent":"authelia-pi","src":null,"desc":"The CVE-2026-53614 that affected mount was solved due to an update in the agent or feed."}
+{"ts":"2026-12-04T17:32:03.757+0700","id":"23502","lvl":3,"agent":"authelia-pi","src":null,"desc":"The CVE-2026-53612 that affected mount was solved due to an update in the agent or feed."}
+{"ts":"2026-12-04T17:32:03.768+0700","id":"23502","lvl":3,"agent":"authelia-pi","src":null,"desc":"The CVE-2026-27456 that affected mount was solved due to an update in the agent or feed."}
+{"ts":"2026-12-04T17:32:03.779+0700","id":"23502","lvl":3,"agent":"authelia-pi","src":null,"desc":"The CVE-2026-13595 that affected mount was solved due to an update in the agent or feed."}
+{"ts":"2026-12-04T17:32:03.836+0700","id":"23502","lvl":3,"agent":"authelia-pi","src":null,"desc":"The CVE-2026-53613 that affected rfkill was solved due to an update in the agent or feed."}
+{"ts":"2026-12-04T17:32:03.847+0700","id":"23502","lvl":3,"agent":"authelia-pi","src":null,"desc":"The CVE-2026-53614 that affected rfkill was solved due to an update in the agent or feed."}
+{"ts":"2026-12-04T17:32:03.858+0700","id":"23502","lvl":3,"agent":"authelia-pi","src":null,"desc":"The CVE-2026-53612 that affected rfkill was solved due to an update in the agent or feed."}
+{"ts":"2026-12-04T17:32:03.869+0700","id":"23502","lvl":3,"agent":"authelia-pi","src":null,"desc":"The CVE-2026-27456 that affected rfkill was solved due to an update in the agent or feed."}
+{"ts":"2026-12-04T17:32:03.879+0700","id":"23502","lvl":3,"agent":"authelia-pi","src":null,"desc":"The CVE-2026-13595 that affected rfkill was solved due to an update in the agent or feed."}
+{"ts":"2026-12-04T17:32:03.937+0700","id":"23502","lvl":3,"agent":"authelia-pi","src":null,"desc":"The CVE-2026-53613 that affected util-linux was solved due to an update in the agent or feed."}
+{"ts":"2026-12-04T17:32:03.948+0700","id":"23502","lvl":3,"agent":"authelia-pi","src":null,"desc":"The CVE-2026-53614 that affected util-linux was solved due to an update in the agent or feed."}
+{"ts":"2026-12-04T17:32:03.958+0700","id":"23502","lvl":3,"agent":"authelia-pi","src":null,"desc":"The CVE-2026-53612 that affected util-linux was solved due to an update in the agent or feed."}
+{"ts":"2026-12-04T17:32:03.969+0700","id":"23502","lvl":3,"agent":"authelia-pi","src":null,"desc":"The CVE-2026-27456 that affected util-linux was solved due to an update in the agent or feed."}
+{"ts":"2026-12-04T17:32:03.980+0700","id":"23502","lvl":3,"agent":"authelia-pi","src":null,"desc":"The CVE-2026-13595 that affected util-linux was solved due to an update in the agent or feed."}

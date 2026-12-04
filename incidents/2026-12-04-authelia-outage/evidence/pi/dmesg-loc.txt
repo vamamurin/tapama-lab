@@ -1,0 +1,14 @@
+[Fri Dec  4 09:30:45 2026] Kernel command line: coherent_pool=1M 8250.nr_uarts=0 snd_bcm2835.enable_headphones=0 cgroup_disable=memory snd_bcm2835.enable_headphones=1 snd_bcm2835.enable_hdmi=1 snd_bcm2835.enable_hdmi=0  vc_mem.mem_base=0x3ec00000 vc_mem.mem_size=0x40000000  console=ttyS0,115200 console=tty1 root=PARTUUID=6b075523-02 rootfstype=ext4 fsck.repair=yes rootwait
+[Fri Dec  4 09:30:49 2026] mmc-bcm2835 3f300000.mmcnr: mmc_debug:0 mmc_debug2:0
+[Fri Dec  4 09:30:49 2026] mmc-bcm2835 3f300000.mmcnr: DMA channel allocated
+[Fri Dec  4 09:30:49 2026] sdhost-bcm2835 3f202000.mmc: loaded - DMA enabled (>1)
+[Fri Dec  4 09:30:49 2026] mmc1: new high speed SDIO card at address 0001
+[Fri Dec  4 09:30:49 2026] mmc0: host does not support reading read-only switch, assuming write-enable
+[Fri Dec  4 09:30:49 2026] mmc0: new high speed SDXC card at address aaaa
+[Fri Dec  4 09:30:49 2026] mmcblk0: mmc0:aaaa SC64G 59.5 GiB
+[Fri Dec  4 09:30:49 2026]  mmcblk0: p1
+[Fri Dec  4 09:30:49 2026] mmcblk0: mmc0:aaaa SC64G 59.5 GiB (quirks 0x00004000)
+[Fri Dec  4 09:31:00 2026] EXT4-fs (sda2): orphan cleanup on readonly fs
+[Fri Dec  4 09:31:00 2026] EXT4-fs (sda2): mounted filesystem e634e0a4-a958-46cb-abad-862d2102573f ro with ordered data mode. Quota mode: none.
+[Fri Dec  4 09:31:06 2026] EXT4-fs (sda2): re-mounted e634e0a4-a958-46cb-abad-862d2102573f r/w.
+[Fri Dec  4 09:31:12 2026] hwmon hwmon1: Undervoltage detected!

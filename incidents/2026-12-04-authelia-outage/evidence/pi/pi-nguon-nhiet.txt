@@ -1,0 +1,2 @@
+throttled=0x50005
+temp=53.2'C

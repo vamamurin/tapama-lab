@@ -1,0 +1,12 @@
+total 1288
+drwxr-xr-x 3 root  root    4096 2026-12-04 09:50:58.221619786 +0000 .
+drwxr-xr-x 4 admin admin   4096 2026-11-29 22:40:18.516188126 +0000 ..
+-rw-r--r-- 1 root  root    4391 2026-11-07 05:16:26.783683481 +0000 configuration.yml
+-rw-rw-r-- 1 root  root   71840 2026-06-12 22:17:12.438728065 +0100 configuration.yml.bak
+-rw-r--r-- 1 root  root    1124 2026-09-24 15:41:41.145954236 +0100 configuration.yml.bak2
+-rw-r--r-- 1 root  root  815104 2026-12-04 09:50:58.201619926 +0000 db.sqlite3
+-rw-r--r-- 1 root  root  397312 2026-09-24 15:50:57.436401834 +0100 db.sqlite3.bak
+-rw------- 1 root  root       0 2026-12-04 09:31:57.302990267 +0000 notification.txt
+drwxr-xr-x 3 root  root    4096 2026-10-27 19:04:33.648330589 +0000 secrets
+-rw-rw-r-- 1 root  root    1672 2026-10-27 20:05:37.904738784 +0000 users_database.yml
+-rw-r--r-- 1 root  root    1108 2026-09-25 23:55:38.818594021 +0100 users_database.yml.bak

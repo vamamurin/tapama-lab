@@ -16,6 +16,7 @@ Mốc chính của hệ thống, tổng hợp từ lịch sử phiên bản củ
 | 03/11/2026 | Công cụ kiểm kê / commit image / dọn dung lượng PnetLab | `runbooks/pnetlab-don-dep.md` |
 | 09/11/2026 | Chuẩn hóa ssh-agent cho team, quy trình đổi prefix đường hầm | `runbooks/ssh-ca-bastion.md` v1.2 |
 | 29–30/11/2026 | **Đo lường M1–M4**; đóng 2 điểm firewall tồn đọng; khôi phục chuỗi phát hiện–chặn brute-force sau khi thay Raspberry Pi | `do-luong/`, `runbooks/brute-force-detection.md` |
+| 04/12/2026 | **Sự cố:** Authelia từ chối mọi lần đăng nhập (14:04), rồi ngừng hẳn khi có người bấm quên mật khẩu (14:11); site quản trị trả 500 tới khi khởi động lại Pi (16:31). Dấu vết: Pi thiếu nguồn, ổ đĩa ngừng ghi từ tối 03/12 | `incidents/2026-12-04-authelia-outage/` |
 | 04/12/2026 | Kịch bản laptop bản 1.1; tách phân tích mật mã luồng SSH thành tài liệu riêng; đưa bằng chứng gốc M1/M2 vào repo | `runbooks/client-laptop.md`, `kien-truc/`, `evidence/` |
 
 ## Trạng thái (04/12/2026)
@@ -23,6 +24,8 @@ Mốc chính của hệ thống, tổng hợp từ lịch sử phiên bản củ
 Mọi runbook trong `docs/runbooks/` đã triển khai xong, kể cả gia hạn chứng chỉ thiết bị có MFA (`renew-gate`). Các máy dùng thường xuyên đã SSH được qua bastion; các máy quan trọng đã có Wazuh agent.
 
 **Đang làm tiếp:**
+
+- Sửa nguồn cho Raspberry Pi (Authelia) và backup Authelia ra ngoài Pi — sau sự cố 04/12.
 
 - Cài Wazuh agent cho các máy còn lại.
 - Đưa các máy còn lại vào SSH CA (client-laptop mục 4.11).

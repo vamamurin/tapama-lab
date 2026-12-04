@@ -1,0 +1,1 @@
+StartedAt=2026-12-04T09:31:43.458381002Z Restarts=0 OOMKilled=false Image=authelia/authelia:4.39.20

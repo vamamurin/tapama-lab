@@ -1,0 +1,14 @@
+2026-12-04 10:01:40 upgrade bsdutils:arm64 1:2.41-5 1:2.41.5-0+deb13u1
+2026-12-04 10:01:46 upgrade liblastlog2-2:arm64 2.41-5 2.41.5-0+deb13u1
+2026-12-04 10:01:51 upgrade eject:arm64 2.41-5 2.41.5-0+deb13u1
+2026-12-04 10:01:51 upgrade bsdextrautils:arm64 2.41-5 2.41.5-0+deb13u1
+2026-12-04 10:01:54 upgrade rfkill:arm64 2.41-5 2.41.5-0+deb13u1
+2026-12-04 10:01:54 upgrade fdisk:arm64 2.41-5 2.41.5-0+deb13u1
+2026-12-04 10:01:56 upgrade libsmartcols1:arm64 2.41-5 2.41.5-0+deb13u1
+2026-12-04 10:02:01 upgrade libblkid1:arm64 2.41-5 2.41.5-0+deb13u1
+2026-12-04 10:02:04 upgrade libmount1:arm64 2.41-5 2.41.5-0+deb13u1
+2026-12-04 10:02:09 upgrade mount:arm64 2.41-5 2.41.5-0+deb13u1
+2026-12-04 10:02:13 upgrade libuuid1:arm64 2.41-5 2.41.5-0+deb13u1
+2026-12-04 10:02:16 upgrade util-linux:arm64 2.41-5 2.41.5-0+deb13u1
+2026-12-04 10:02:57 upgrade libfdisk1:arm64 2.41-5 2.41.5-0+deb13u1
+2026-12-04 10:02:57 upgrade login:arm64 1:4.16.0-2+really2.41-5 1:4.16.0-2+really2.41.5-0+deb13u1

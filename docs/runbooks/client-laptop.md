@@ -88,7 +88,7 @@ Mọi quản trị viên hiện đều đã có tài khoản. Ai chưa có liên
 1. Mở `https://auth.tapama.cloud` và đăng nhập bằng username + mật khẩu.
    *(Trang này không đòi chứng chỉ thiết bị, nên làm được ngay cả khi chưa có chứng chỉ thiết bị)*
 2. Vào **Methods** → **Register device**.
-3. Authelia yêu cầu nhập một **mã xác minh** -> liên hệ vamamurin để lấy mã (Cụ thể là lấy ở file /opt/authelia/config/notifications.txt của máy authelia).
+3. Authelia yêu cầu nhập một **mã xác minh** -> liên hệ vamamurin để lấy mã (Cụ thể là lấy ở file /opt/authelia/config/notification.txt của máy authelia).
 4. Nhập mã → màn hình hiện **mã QR** -> quét bằng app TOTP (Apple Passwords, Google Authenticator, Aegis…) hoặc đăng ký khóa FIDO2 (FIDO2 thì dùng google là tương thích nhất, vừa tiện lợi, vừa bảo mật cao).
 5. Thử đăng xuất rồi đăng nhập lại bằng mật khẩu + mã TOTP để chắc chắn MFA chạy.
 

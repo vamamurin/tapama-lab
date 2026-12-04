@@ -21,6 +21,12 @@ Tài liệu vận hành của hệ thống tapama-lab, viết cho đội ngũ ti
 
 Bằng chứng gốc của đợt đo (output và ảnh chụp): [`../evidence/2026-11-29/`](../evidence/2026-11-29/).
 
+**Báo cáo sự cố sau bàn giao** ([`../incidents/`](../incidents/), mỗi sự cố một thư mục gồm báo cáo và bằng chứng):
+
+| Ngày | Sự cố | Trạng thái |
+|---|---|---|
+| 04/12/2026 | [Authelia từ chối mọi lần đăng nhập rồi ngừng hẳn, site quản trị trả 500](../incidents/2026-12-04-authelia-outage/) | Đã khôi phục; nguyên nhân gốc là giả thuyết mạnh |
+
 ## Quy ước
 
 - **IP:** dải nội bộ RFC 1918 giữ nguyên (xem Phụ lục B của tài liệu bàn giao). IP public, serial chứng chỉ, prefix đường hầm, bí mật — đã lược hoặc thay bằng `<placeholder>` (xem [`../SECURITY.md`](../SECURITY.md)).

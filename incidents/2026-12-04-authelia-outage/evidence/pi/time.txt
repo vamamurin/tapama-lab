@@ -1,0 +1,7 @@
+               Local time: Fri 2026-12-04 10:13:13 GMT
+           Universal time: Fri 2026-12-04 10:13:13 UTC
+                 RTC time: n/a
+                Time zone: Europe/London (GMT, +0000)
+System clock synchronized: yes
+              NTP service: active
+          RTC in local TZ: no

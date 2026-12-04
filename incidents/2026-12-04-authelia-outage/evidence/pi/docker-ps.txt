@@ -1,0 +1,2 @@
+CONTAINER ID   IMAGE                       COMMAND                CREATED      STATUS                    PORTS                                         NAMES
+3404a7099f16   authelia/authelia:4.39.20   "/app/entrypoint.sh"   4 days ago   Up 41 minutes (healthy)   0.0.0.0:9091->9091/tcp, [::]:9091->9091/tcp   authelia

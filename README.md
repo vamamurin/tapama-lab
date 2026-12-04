@@ -108,6 +108,7 @@ docs/
     do-luong.md                  Measurements M1–M4 with plaintext evidence
     do-luong-m3.md               Detection-coverage test procedure
 evidence/2026-11-29/             Raw measurement output and screenshots (M1, M2)
+incidents/                       Post-handover incident reports, one folder per incident (report + evidence)
 configs/                         Deployed configuration (nginx, step-ca, sshd, systemd, Proxmox FW, Wazuh, Authelia)
 scripts/                         Operational & measurement scripts (CRL refresh, renew-gate, seg-check, ttb, pnet-audit…)
 CHANGELOG.md                     Project timeline
