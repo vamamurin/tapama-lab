@@ -2,7 +2,7 @@
 
 **tapama-lab** is the infrastructure that team **tapama** built and operates for its hosting / VPS business and for security research. It runs real tenant workloads and the team's own services on a single Proxmox node, fronted by pfSense, and is designed around Google's **BeyondCorp** model: no VPN, one HTTPS entry point, and every admin request checked for **device + user + authorization**.
 
-This repository is the operations record of that system — handover documents, runbooks, incident write-ups, measured results and the configs/scripts actually deployed. Documentation is written in **Vietnamese**; this README is in English.
+**tapama-lab** is a self-hosted infrastructure that team **tapama** built and operates to learn and practise running real systems securely. It hosts the team's own services and a few small web workloads on a single Proxmox node, fronted by pfSense, and is designed around Google's **BeyondCorp** model: no VPN, one HTTPS entry point, and every admin request checked for **device + user + authorization**.
 
 > Sanitized for publication — see [`SECURITY.md`](SECURITY.md). Internal RFC 1918 addressing is kept because the firewall design cannot be read without it.
 
